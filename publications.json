@@ -1,11 +1,11 @@
 {
   "_readme": "Single source of truth for the Publications section AND the hero article counter. Edit THIS file, never the generated HTML. Rebuild: python3 scripts/build_publications.py (also runs in CI on push). status: published | in_press (requires accepted_date) | under_review (requires since = submission date; journal NOT listed publicly) | revise_resubmit (requires journal + since = decision date). Working papers are auto-ordered R&R -> under review -> other, newest first. The build lints stale statuses. Research themes: `themes` (id/title/blurb) drives the Research section cards; every entry carries `themes: [ids]` (lint: non-empty, known ids), the build counts articles and working papers per theme and tags each pub-item with data-themes for the on-page filter.",
   "metrics": {
-    "citations": 126,
+    "citations": 127,
     "h_index": 7,
     "i10_index": 5,
     "source": "Google Scholar",
-    "checked": "2026-11-22"
+    "checked": "2026-12-08"
   },
   "themes": [
     {
@@ -66,8 +66,14 @@
       "year": 2026,
       "title": "Marine Bioinvasion and the Mediterranean Tourism Economy: Regional Overlap of Silver-Cheeked Toadfish Records with Tourism Activity",
       "venue": "Current Issues in Tourism",
-      "status": "in_press",
-      "accepted_date": "2026-11-18",
+      "detail": "1–8",
+      "status": "published",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1080/13683500.2026.2768494"
+        }
+      ],
       "themes": [
         "tourism"
       ]
@@ -111,7 +117,7 @@
       "year": 2026,
       "title": "How cannibalization effects shape trademark renewal decisions at the firm level",
       "venue": "Journal of Industrial and Business Economics",
-      "detail": "online first",
+      "detail": "53(4), 2081–2100",
       "links": [
         {
           "label": "DOI",
@@ -146,7 +152,7 @@
       "year": 2026,
       "title": "Measuring the Digital Economy for Policy Modeling: Evidence from Sectoral Value Added in OECD Economies",
       "venue": "Journal of Policy Modeling",
-      "detail": "107070",
+      "detail": "48(6), 107070",
       "links": [
         {
           "label": "DOI",
@@ -553,10 +559,10 @@
     {
       "authors": "Gkouskos, G., Agiropoulos, C. & Galanos, G.",
       "year": 2026,
-      "title": "Instant Credit Transfers and Deposit Rate Pass-Through in the Euro Area",
+      "title": "Instant Payments, Account Switching and Deposit Rate Pass Through in the Euro Area",
       "venue": "Working paper",
       "status": "under_review",
-      "since": "2026-11-21",
+      "since": "2026-12-06",
       "themes": [
         "markets"
       ]
@@ -596,12 +602,12 @@
       ]
     },
     {
-      "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
+      "authors": "Gkouskos, G., Galanos, G., Agiropoulos, C. & Karkalakos, S.",
       "year": 2026,
-      "title": "Stock market penalties for airline and railroad accidents in the United States, 1990-2025",
+      "title": "Stock market penalties for airline and railroad accidents in the United States",
       "venue": "Working paper",
       "status": "under_review",
-      "since": "2026-11-21",
+      "since": "2026-12-03",
       "themes": [
         "markets"
       ]
@@ -679,11 +685,11 @@
     {
       "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
       "year": 2026,
-      "title": "Recovering spectrum rent from published national accounts: Evidence from Europe",
+      "title": "Recording spectrum licence receipts in government accounts: Rule and practice in Europe",
       "venue": "Working paper",
       "status": "revise_resubmit",
       "journal": "Review of Income and Wealth",
-      "since": "2026-09-20",
+      "since": "2026-12-01",
       "themes": [
         "fiscal"
       ]
@@ -841,8 +847,9 @@
       "year": 2026,
       "title": "Conflict escalation, resolution and defence-equity repricing, 1990-2025",
       "venue": "Working paper",
-      "status": "under_review",
-      "since": "2026-09-20",
+      "status": "revise_resubmit",
+      "journal": "International Review of Economics and Finance",
+      "since": "2026-12-01",
       "themes": [
         "markets"
       ]
@@ -1065,8 +1072,9 @@
       "year": 2026,
       "title": "Do Entrepreneurship and Innovation Indicators Inform Public Policy? Indicator-Level, Sectoral Evidence from OECD Economies",
       "venue": "Working paper",
-      "status": "under_review",
-      "since": "2026-06-10",
+      "status": "revise_resubmit",
+      "journal": "Journal of Entrepreneurship and Public Policy",
+      "since": "2026-11-27",
       "themes": [
         "digital",
         "structural"
