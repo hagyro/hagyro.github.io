@@ -51,6 +51,17 @@
   ],
   "articles": [
     {
+      "authors": "Gkouskos, G., Agiropoulos, C. & Galanos, G.",
+      "year": 2026,
+      "title": "Employee representation and the normal working week in Europe: Long hours, work intensity and work family strain",
+      "venue": "Economic and Industrial Democracy",
+      "status": "in_press",
+      "accepted_date": "2026-12-09",
+      "themes": [
+        "population"
+      ]
+    },
+    {
       "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
       "year": 2027,
       "title": "Recovery Regimes after Crises: Sectoral Reallocation, Structural Selection and Post-Crisis Performance in Europe",
@@ -692,18 +703,6 @@
       "since": "2026-12-01",
       "themes": [
         "fiscal"
-      ]
-    },
-    {
-      "authors": "Gkouskos, G., Agiropoulos, C. & Galanos, G.",
-      "year": 2026,
-      "title": "Employee representation and the normal working week in Europe: Long hours, work intensity and work family strain",
-      "venue": "Working paper",
-      "status": "revise_resubmit",
-      "journal": "Economic and Industrial Democracy",
-      "since": "2026-11-25",
-      "themes": [
-        "population"
       ]
     },
     {
