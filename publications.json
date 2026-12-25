@@ -1,11 +1,11 @@
 {
   "_readme": "Single source of truth for the Publications section AND the hero article counter. Edit THIS file, never the generated HTML. Rebuild: python3 scripts/build_publications.py (also runs in CI on push). status: published | in_press (requires accepted_date) | under_review (requires since = submission date; journal NOT listed publicly) | revise_resubmit (requires journal + since = decision date). Working papers are auto-ordered R&R -> under review -> other, newest first. The build lints stale statuses. Research themes: `themes` (id/title/blurb) drives the Research section cards; every entry carries `themes: [ids]` (lint: non-empty, known ids), the build counts articles and working papers per theme and tags each pub-item with data-themes for the on-page filter.",
   "metrics": {
-    "citations": 127,
+    "citations": 133,
     "h_index": 7,
-    "i10_index": 5,
+    "i10_index": 6,
     "source": "Google Scholar",
-    "checked": "2026-12-08"
+    "checked": "2026-12-25"
   },
   "themes": [
     {
@@ -50,6 +50,35 @@
     }
   ],
   "articles": [
+    {
+      "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
+      "year": 2026,
+      "title": "Geopolitical risk and defence equity: Evidence from conflict escalation and resolution",
+      "venue": "International Review of Economics and Finance",
+      "detail": "106304",
+      "status": "in_press",
+      "accepted_date": "2026-12-23",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.iref.2026.106304"
+        }
+      ],
+      "themes": [
+        "markets"
+      ]
+    },
+    {
+      "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
+      "year": 2027,
+      "title": "Recording spectrum licence receipts in government accounts: Rule and practice in Europe",
+      "venue": "Review of Income and Wealth",
+      "status": "in_press",
+      "accepted_date": "2026-12-24",
+      "themes": [
+        "fiscal"
+      ]
+    },
     {
       "authors": "Gkouskos, G., Agiropoulos, C. & Galanos, G.",
       "year": 2026,
@@ -583,8 +612,7 @@
       "year": 2026,
       "title": "Border regions and a common currency: Bulgaria's euro adoption at the Greek-Bulgarian border",
       "venue": "Working paper",
-      "status": "under_review",
-      "since": "2026-11-20",
+      "status": "working_paper",
       "themes": [
         "structural"
       ]
@@ -640,11 +668,12 @@
       "year": 2026,
       "title": "The disposition effect on a decentralized exchange: Wallet-level evidence from meme tokens",
       "venue": "Working paper",
-      "status": "under_review",
-      "since": "2026-11-02",
+      "status": "revise_resubmit",
+      "since": "2026-12-17",
       "themes": [
         "markets"
-      ]
+      ],
+      "journal": "Journal of Economic Psychology"
     },
     {
       "authors": "Panagiotopoulos, P., Roukanas, S. & Agiropoulos, C.",
@@ -694,24 +723,12 @@
       ]
     },
     {
-      "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
-      "year": 2026,
-      "title": "Recording spectrum licence receipts in government accounts: Rule and practice in Europe",
-      "venue": "Working paper",
-      "status": "revise_resubmit",
-      "journal": "Review of Income and Wealth",
-      "since": "2026-12-01",
-      "themes": [
-        "fiscal"
-      ]
-    },
-    {
       "authors": "Gkouskos, G. & Agiropoulos, C.",
       "year": 2026,
-      "title": "Markets at the regulatory perimeter: the economic content of the legal classification of event contracts",
+      "title": "Markets at the regulatory perimeter: settlement design, trading outcomes and the legal classification of event contracts",
       "venue": "Working paper",
       "status": "revise_resubmit",
-      "since": "2026-10-12",
+      "since": "2026-12-21",
       "journal": "The Journal of Futures Markets",
       "themes": [
         "regulation",
@@ -811,12 +828,13 @@
       "year": 2026,
       "title": "Foreign ownership as a trajectory: Minority entry and the path to control in cross-border acquisitions",
       "venue": "Working paper",
-      "status": "under_review",
-      "since": "2026-09-22",
+      "status": "revise_resubmit",
+      "since": "2026-12-19",
       "themes": [
         "structural",
         "markets"
-      ]
+      ],
+      "journal": "Thunderbird International Business Review"
     },
     {
       "authors": "Gkouskos, G., Agiropoulos, C. & Galanos, G.",
@@ -839,18 +857,6 @@
       "themes": [
         "digital",
         "population"
-      ]
-    },
-    {
-      "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
-      "year": 2026,
-      "title": "Conflict escalation, resolution and defence-equity repricing, 1990-2025",
-      "venue": "Working paper",
-      "status": "revise_resubmit",
-      "journal": "International Review of Economics and Finance",
-      "since": "2026-12-01",
-      "themes": [
-        "markets"
       ]
     },
     {
@@ -1106,6 +1112,30 @@
       "status": "working_paper",
       "themes": [
         "methods"
+      ]
+    },
+    {
+      "authors": "Gkouskos, G., Galanos, G., Agiropoulos, C. & Tsioutsios, A.",
+      "year": 2026,
+      "title": "National digital capability and the reallocation of employment toward digital-intensive industries in OECD economies",
+      "venue": "Working paper",
+      "status": "revise_resubmit",
+      "journal": "Economics of Innovation and New Technology",
+      "since": "2026-12-17",
+      "themes": [
+        "digital",
+        "structural"
+      ]
+    },
+    {
+      "authors": "Gkouskos, G., Karkalakos, S., Agiropoulos, C. & Galanos, G.",
+      "year": 2026,
+      "title": "Deeper Trade Integration and the Cost of Tariff Shocks: Canada and the European Union after the 2025 US Tariffs",
+      "venue": "Working paper",
+      "status": "under_review",
+      "since": "2026-12-21",
+      "themes": [
+        "structural"
       ]
     }
   ],
