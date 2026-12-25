@@ -1,5 +1,5 @@
 {
-  "_readme": "Single source of truth for the Publications section AND the hero article counter. Edit THIS file, never the generated HTML. Rebuild: python3 scripts/build_publications.py (also runs in CI on push). status: published | in_press (requires accepted_date) | under_review (requires since = submission date; journal NOT listed publicly) | revise_resubmit (requires journal + since = decision date). Working papers are auto-ordered R&R -> under review -> other, newest first. The build lints stale statuses. Research themes: `themes` (id/title/blurb) drives the Research section cards; every entry carries `themes: [ids]` (lint: non-empty, known ids), the build counts articles and working papers per theme and tags each pub-item with data-themes for the on-page filter.",
+  "_readme": "Single source of truth for the Publications section AND the hero article counter. Edit THIS file, never the generated HTML. Rebuild: python3 scripts/build_publications.py (also runs in CI on push). status: published | in_press (requires accepted_date) | under_review (requires since = submission date; journal NOT listed publicly) | revise_resubmit (requires journal + since = decision date). Working papers are auto-ordered R&R -> under review -> other, newest first. The build lints stale statuses. Research themes: `themes` (id/title/blurb) drives the Research section cards; every entry carries `themes: [ids]` (lint: non-empty, known ids), the build counts articles and working papers per theme and tags each pub-item with data-themes for the on-page filter. Quality panel: `journal_ranks` maps every article venue and every R&R journal to {ajg, sjr} (AJG 2024 rating, SCImago best quartile; null = not listed / not indexed) and drives the KPI tiles, the two segmented bars and the data-q / data-ajg filter tags (lint: missing venue, bad value, or ranks unchecked for >18 months).",
   "metrics": {
     "citations": 133,
     "h_index": 7,
@@ -49,6 +49,169 @@
       "blurb": "Spurious regression and serial correlation for independent stationary AR(1) processes, the size–power balance in tests of association, estimator dependence in panel and state-dependence settings, and measurement-first identification across the applied work above."
     }
   ],
+  "journal_ranks": {
+    "_source": {
+      "ajg": "Chartered ABS Academic Journal Guide 2024 (journalranking.org copy), retrieved 2026-12-25; null = not listed",
+      "sjr": "SCImago Journal Rank 2025 edition, best quartile (scimagojr.com journalrank export), retrieved 2026-12-25; null = not indexed",
+      "checked": "2026-12-25"
+    },
+    "Applied Economics Letters": {
+      "ajg": "1",
+      "sjr": "Q3"
+    },
+    "Bulletin of Economic Research": {
+      "ajg": "2",
+      "sjr": "Q3"
+    },
+    "Current Issues in Tourism": {
+      "ajg": "2",
+      "sjr": "Q1"
+    },
+    "Economic and Industrial Democracy": {
+      "ajg": "3",
+      "sjr": "Q1"
+    },
+    "Economics of Innovation and New Technology": {
+      "ajg": "2",
+      "sjr": "Q1"
+    },
+    "Economies": {
+      "ajg": "1",
+      "sjr": "Q2"
+    },
+    "Engineering Proceedings": {
+      "ajg": null,
+      "sjr": "Q3"
+    },
+    "International Advances in Economic Research": {
+      "ajg": "1",
+      "sjr": "Q3"
+    },
+    "International Journal of Finance and Economics": {
+      "ajg": "3",
+      "sjr": "Q2"
+    },
+    "International Journal of Financial Research": {
+      "ajg": null,
+      "sjr": null
+    },
+    "International Journal of Forecasting": {
+      "ajg": "3",
+      "sjr": "Q1"
+    },
+    "International Review of Economics and Finance": {
+      "ajg": "2",
+      "sjr": "Q1"
+    },
+    "International Review of Financial Analysis": {
+      "ajg": "3",
+      "sjr": "Q1"
+    },
+    "Journal of Banking Regulation": {
+      "ajg": "2",
+      "sjr": "Q2"
+    },
+    "Journal of Economic Psychology": {
+      "ajg": "2",
+      "sjr": "Q1"
+    },
+    "Journal of Economic Studies": {
+      "ajg": "2",
+      "sjr": "Q1"
+    },
+    "Journal of Economics, Management and Trade": {
+      "ajg": null,
+      "sjr": null
+    },
+    "Journal of Entrepreneurship and Public Policy": {
+      "ajg": "1",
+      "sjr": "Q2"
+    },
+    "Journal of Financial Regulation and Compliance": {
+      "ajg": "1",
+      "sjr": "Q2"
+    },
+    "Journal of Financial Stability": {
+      "ajg": "3",
+      "sjr": "Q1"
+    },
+    "Journal of Forest Economics": {
+      "ajg": "2",
+      "sjr": "Q3"
+    },
+    "Journal of Industrial and Business Economics": {
+      "ajg": "1",
+      "sjr": "Q1"
+    },
+    "Journal of Policy Modeling": {
+      "ajg": "2",
+      "sjr": "Q2"
+    },
+    "Journal of the Knowledge Economy": {
+      "ajg": "1",
+      "sjr": "Q2"
+    },
+    "Michigan State Law Review": {
+      "ajg": null,
+      "sjr": null
+    },
+    "Research in Transportation Economics": {
+      "ajg": "1",
+      "sjr": "Q1"
+    },
+    "Research in World Economy": {
+      "ajg": null,
+      "sjr": null
+    },
+    "Review of Economic Analysis": {
+      "ajg": "1",
+      "sjr": "Q4"
+    },
+    "Review of Income and Wealth": {
+      "ajg": "3",
+      "sjr": "Q1"
+    },
+    "Risk Governance and Control": {
+      "ajg": null,
+      "sjr": "Q4"
+    },
+    "SPOUDAI Journal of Economics and Business": {
+      "ajg": null,
+      "sjr": null
+    },
+    "Technology in Society": {
+      "ajg": null,
+      "sjr": "Q1"
+    },
+    "The Annals of Regional Science": {
+      "ajg": "2",
+      "sjr": "Q1"
+    },
+    "The Journal of Futures Markets": {
+      "ajg": "3",
+      "sjr": "Q2"
+    },
+    "Theoretical Economics Letters": {
+      "ajg": null,
+      "sjr": null
+    },
+    "Thunderbird International Business Review": {
+      "ajg": "2",
+      "sjr": "Q1"
+    },
+    "Tourism Economics": {
+      "ajg": "2",
+      "sjr": "Q1"
+    },
+    "World Patent Information": {
+      "ajg": null,
+      "sjr": "Q2"
+    },
+    "World Review of Entrepreneurship, Management and Sustainable Development": {
+      "ajg": "1",
+      "sjr": "Q4"
+    }
+  },
   "articles": [
     {
       "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",

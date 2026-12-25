@@ -427,6 +427,41 @@
   .theme-filter { margin: -1.5rem auto 2rem; max-width: 900px; padding: 0.7rem 1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); font-size: 0.9rem; color: var(--text); }
   .theme-filter button { border: none; background: none; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; padding: 0; }
   .pub-item.theme-hidden, .pub-category.theme-hidden { display: none; }
+  /* PUBLICATION QUALITY PANEL (generated markup, see scripts/build_publications.py) */
+  .quality { max-width: 900px; margin: -1rem auto 2.5rem; padding: 1.6rem 1.8rem 1.2rem; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+  .quality-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.4rem 1rem; margin-bottom: 1.2rem; }
+  .quality-head h3 { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--navy); margin: 0; }
+  .quality-head span { font-size: 0.82rem; color: var(--muted); }
+  .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; margin-bottom: 1.4rem; }
+  .kpi { border-left: 3px solid var(--light-accent); padding: 0.2rem 0 0.2rem 0.8rem; }
+  .kpi-value { font-size: 2rem; font-weight: 600; line-height: 1.1; color: var(--navy); font-variant-numeric: tabular-nums; }
+  .kpi-label { font-size: 0.78rem; color: var(--muted); line-height: 1.35; margin-top: 0.2rem; }
+  .seg-row { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.3rem 1rem; align-items: center; margin-bottom: 0.9rem; }
+  .seg-name { font-size: 0.82rem; font-weight: 600; color: var(--text); }
+  .seg-bar { display: flex; gap: 2px; height: 28px; }
+  .seg { position: relative; min-width: 22px; border: 0; border-radius: 4px; padding: 0 0 0 7px; font: 600 0.78rem/28px inherit; font-family: inherit; text-align: left; cursor: pointer; font-variant-numeric: tabular-nums; transition: filter .15s, transform .15s; }
+  .seg:hover, .seg:focus-visible { filter: brightness(1.12); transform: translateY(-1px); }
+  .seg:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .seg.active { box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--gold); }
+  .seg-none { background: repeating-linear-gradient(135deg, #eceef1 0 6px, #dfe3e8 6px 8px); color: #13222f; }
+  .seg[data-tip]:hover::after, .seg[data-tip]:focus-visible::after { content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); white-space: nowrap; background: var(--navy); color: #fff; font-weight: 500; font-size: 0.75rem; line-height: 1.2; padding: 0.4rem 0.6rem; border-radius: 6px; pointer-events: none; z-index: 5; box-shadow: 0 4px 14px rgba(0,0,0,0.15); }
+  .seg-legend { grid-column: 2; display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; list-style: none; margin: 0; padding: 0; font-size: 0.75rem; color: var(--muted); }
+  .seg-legend li { display: flex; align-items: center; gap: 0.35rem; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
+  .quality-pipeline { font-size: 0.85rem; color: var(--text); margin: 0.6rem 0 0.4rem; }
+  .quality-table { font-size: 0.82rem; margin: 0.4rem 0; }
+  .quality-table summary { cursor: pointer; color: var(--accent); }
+  .quality-table table { width: 100%; border-collapse: collapse; margin-top: 0.6rem; }
+  .quality-table th, .quality-table td { text-align: left; padding: 0.3rem 0.5rem; border-bottom: 1px solid var(--border); }
+  .quality-table th { color: var(--muted); font-weight: 600; }
+  .quality-table td:not(:first-child), .quality-table th:not(:first-child) { text-align: center; white-space: nowrap; }
+  .quality-source { font-size: 0.72rem; color: var(--muted); margin: 0.6rem 0 0; line-height: 1.5; }
+  @media (max-width: 768px) {
+    .quality { padding: 1.2rem 1rem; }
+    .kpi-row { grid-template-columns: repeat(2, 1fr); }
+    .seg-row { grid-template-columns: 1fr; }
+    .seg-legend { grid-column: 1; }
+  }
 </style>
 </head>
 <body>
@@ -501,7 +536,7 @@
         <div class="stat-label">Book Chapters</div>
       </div>
       <div class="stat">
-        <span class="stat-num">12</span>
+        <span class="stat-num">15</span>
         <div class="stat-label">Conferences</div>
       </div>
       <div class="stat">
@@ -638,6 +673,33 @@
       <h2>Publications</h2>
       <div class="underline"></div>
     </div>
+    <!-- QUALITY:START (generated from publications.json journal_ranks — do not edit by hand) -->
+    <div class="quality" aria-labelledby="quality-title">
+      <div class="quality-head">
+        <h3 id="quality-title">Publication quality profile</h3>
+        <span>31 peer-reviewed journal articles, by the rank of the journal</span>
+      </div>
+      <div class="kpi-row"><div class="kpi"><div class="kpi-value">8</div><div class="kpi-label">articles in Scimago Q1 journals</div></div><div class="kpi"><div class="kpi-value">12</div><div class="kpi-label">articles in Q1&ndash;Q2 journals</div></div><div class="kpi"><div class="kpi-value">3</div><div class="kpi-label">articles in AJG 3&#9733;+ journals</div></div><div class="kpi"><div class="kpi-value">133</div><div class="kpi-label">Google Scholar citations</div></div></div>
+      <div class="seg-row">
+        <div class="seg-name">Scimago quartile</div>
+        <div class="seg-bar" role="group" aria-label="Articles by Scimago quartile"><button type="button" class="seg" style="flex:8 1 0;background:#0f2b46;color:#ffffff;" data-filter="q" data-value="Q1" data-title="Q1" data-tip="Q1: 8 of 31 articles (26%)" aria-label="Q1: 8 of 31 articles (26%). Show these articles">8</button><button type="button" class="seg" style="flex:4 1 0;background:#1d5a85;color:#ffffff;" data-filter="q" data-value="Q2" data-title="Q2" data-tip="Q2: 4 of 31 articles (13%)" aria-label="Q2: 4 of 31 articles (13%). Show these articles">4</button><button type="button" class="seg" style="flex:8 1 0;background:#3a8fca;color:#ffffff;" data-filter="q" data-value="Q3" data-title="Q3" data-tip="Q3: 8 of 31 articles (26%)" aria-label="Q3: 8 of 31 articles (26%). Show these articles">8</button><button type="button" class="seg" style="flex:3 1 0;background:#8fc1e3;color:#13222f;" data-filter="q" data-value="Q4" data-title="Q4" data-tip="Q4: 3 of 31 articles (10%)" aria-label="Q4: 3 of 31 articles (10%). Show these articles">3</button><button type="button" class="seg seg-none" style="flex:8 1 0;" data-filter="q" data-value="none" data-title="Not indexed" data-tip="Not indexed: 8 of 31 articles (26%)" aria-label="Not indexed: 8 of 31 articles (26%). Show these articles">8</button></div>
+        <ul class="seg-legend"><li><i class="sw" style="background:#0f2b46"></i>Q1</li><li><i class="sw" style="background:#1d5a85"></i>Q2</li><li><i class="sw" style="background:#3a8fca"></i>Q3</li><li><i class="sw" style="background:#8fc1e3"></i>Q4</li><li><i class="sw seg-none"></i>Not indexed</li></ul>
+      </div>
+      <div class="seg-row">
+        <div class="seg-name">AJG 2024 rating</div>
+        <div class="seg-bar" role="group" aria-label="Articles by AJG 2024 rating"><button type="button" class="seg" style="flex:3 1 0;background:#0f2b46;color:#ffffff;" data-filter="ajg" data-value="3" data-title="AJG 3★" data-tip="AJG 3★: 3 of 31 articles (10%)" aria-label="AJG 3★: 3 of 31 articles (10%). Show these articles">3</button><button type="button" class="seg" style="flex:5 1 0;background:#1d5a85;color:#ffffff;" data-filter="ajg" data-value="2" data-title="AJG 2★" data-tip="AJG 2★: 5 of 31 articles (16%)" aria-label="AJG 2★: 5 of 31 articles (16%). Show these articles">5</button><button type="button" class="seg" style="flex:10 1 0;background:#3a8fca;color:#ffffff;" data-filter="ajg" data-value="1" data-title="AJG 1★" data-tip="AJG 1★: 10 of 31 articles (32%)" aria-label="AJG 1★: 10 of 31 articles (32%). Show these articles">10</button><button type="button" class="seg seg-none" style="flex:13 1 0;" data-filter="ajg" data-value="none" data-title="Not listed" data-tip="Not listed: 13 of 31 articles (42%)" aria-label="Not listed: 13 of 31 articles (42%). Show these articles">13</button></div>
+        <ul class="seg-legend"><li><i class="sw" style="background:#0f2b46"></i>AJG 3★</li><li><i class="sw" style="background:#1d5a85"></i>AJG 2★</li><li><i class="sw" style="background:#3a8fca"></i>AJG 1★</li><li><i class="sw seg-none"></i>Not listed</li></ul>
+      </div>
+      <p class="quality-pipeline">In revise &amp; resubmit: <strong>16</strong> papers, <strong>9</strong> at Q1 journals and <strong>4</strong> at AJG 3&#9733;+ journals.</p>
+      <details class="quality-table">
+        <summary>Journal-level data</summary>
+        <table><thead><tr><th>Journal</th><th>Articles</th><th>SJR quartile</th><th>AJG 2024</th></tr></thead>
+        <tbody><tr><td>International Review of Economics and Finance</td><td>2</td><td>Q1</td><td>2&#9733;</td></tr><tr><td>Current Issues in Tourism</td><td>1</td><td>Q1</td><td>2&#9733;</td></tr><tr><td>Economic and Industrial Democracy</td><td>1</td><td>Q1</td><td>3&#9733;</td></tr><tr><td>Journal of Economic Studies</td><td>1</td><td>Q1</td><td>2&#9733;</td></tr><tr><td>Journal of Industrial and Business Economics</td><td>1</td><td>Q1</td><td>1&#9733;</td></tr><tr><td>Review of Income and Wealth</td><td>1</td><td>Q1</td><td>3&#9733;</td></tr><tr><td>Technology in Society</td><td>1</td><td>Q1</td><td>&ndash;</td></tr><tr><td>Economies</td><td>1</td><td>Q2</td><td>1&#9733;</td></tr><tr><td>International Journal of Finance and Economics</td><td>1</td><td>Q2</td><td>3&#9733;</td></tr><tr><td>Journal of Policy Modeling</td><td>1</td><td>Q2</td><td>2&#9733;</td></tr><tr><td>Journal of the Knowledge Economy</td><td>1</td><td>Q2</td><td>1&#9733;</td></tr><tr><td>Engineering Proceedings</td><td>3</td><td>Q3</td><td>&ndash;</td></tr><tr><td>International Advances in Economic Research</td><td>3</td><td>Q3</td><td>1&#9733;</td></tr><tr><td>Applied Economics Letters</td><td>2</td><td>Q3</td><td>1&#9733;</td></tr><tr><td>Review of Economic Analysis</td><td>1</td><td>Q4</td><td>1&#9733;</td></tr><tr><td>Risk Governance and Control</td><td>1</td><td>Q4</td><td>&ndash;</td></tr><tr><td>World Review of Entrepreneurship, Management and Sustainable Development</td><td>1</td><td>Q4</td><td>1&#9733;</td></tr><tr><td>SPOUDAI Journal of Economics and Business</td><td>2</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td>Theoretical Economics Letters</td><td>2</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td>International Journal of Financial Research</td><td>1</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td>Journal of Economics, Management and Trade</td><td>1</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td>Michigan State Law Review</td><td>1</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td>Research in World Economy</td><td>1</td><td>&ndash;</td><td>&ndash;</td></tr></tbody></table>
+      </details>
+      <p class="quality-source">Click a segment to filter the list. Sources: SCImago Journal Rank 2025 (best quartile) and
+        Chartered ABS Academic Journal Guide 2024. Current journal ranks are applied to articles of every year. Checked 25 December 2026.</p>
+    </div>
+<!-- QUALITY:END -->
     <div class="theme-filter" id="theme-filter" hidden>
       Showing <strong id="theme-filter-title"></strong> <span id="theme-filter-count"></span>
       &middot; <button type="button" id="theme-filter-clear">Show all publications</button>
@@ -646,127 +708,127 @@
     <!-- PUBLICATIONS:START (generated from publications.json — do not edit by hand) -->
     <div class="pub-category">
       <h3>Peer-Reviewed Journal Articles <span>31</span></h3>
-      <div class="pub-item" data-themes="markets">
+      <div class="pub-item" data-themes="markets" data-q="Q1" data-ajg="2">
         <div class="pub-num">1</div>
         <div class="pub-text">Gkouskos, G., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2026). Geopolitical risk and defence equity: Evidence from conflict escalation and resolution. <em>International Review of Economics and Finance</em>, 106304. <span class="pub-badge">(in press)</span> <a href="https://doi.org/10.1016/j.iref.2026.106304" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="fiscal">
+      <div class="pub-item" data-themes="fiscal" data-q="Q1" data-ajg="3">
         <div class="pub-num">2</div>
         <div class="pub-text">Gkouskos, G., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2027). Recording spectrum licence receipts in government accounts: Rule and practice in Europe. <em>Review of Income and Wealth</em>. <span class="pub-badge">(in press)</span></div>
       </div>
-      <div class="pub-item" data-themes="population">
+      <div class="pub-item" data-themes="population" data-q="Q1" data-ajg="3">
         <div class="pub-num">3</div>
         <div class="pub-text">Gkouskos, G., <strong>Agiropoulos, C.</strong> &amp; Galanos, G. (2026). Employee representation and the normal working week in Europe: Long hours, work intensity and work family strain. <em>Economic and Industrial Democracy</em>. <span class="pub-badge">(in press)</span></div>
       </div>
-      <div class="pub-item" data-themes="structural">
+      <div class="pub-item" data-themes="structural" data-q="Q4" data-ajg="1">
         <div class="pub-num">4</div>
         <div class="pub-text">Gkouskos, G., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2027). Recovery Regimes after Crises: Sectoral Reallocation, Structural Selection and Post-Crisis Performance in Europe. <em>Review of Economic Analysis</em>. <span class="pub-badge">(in press)</span></div>
       </div>
-      <div class="pub-item" data-themes="tourism">
+      <div class="pub-item" data-themes="tourism" data-q="Q1" data-ajg="2">
         <div class="pub-num">5</div>
         <div class="pub-text">Gkouskos, G., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2026). Marine Bioinvasion and the Mediterranean Tourism Economy: Regional Overlap of Silver-Cheeked Toadfish Records with Tourism Activity. <em>Current Issues in Tourism</em>, 1–8. <a href="https://doi.org/10.1080/13683500.2026.2768494" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="digital">
+      <div class="pub-item" data-themes="digital" data-q="Q2" data-ajg="1">
         <div class="pub-num">6</div>
         <div class="pub-text">Gkouskos, G., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2026). Digital Knowledge Processes and Value Creation in Knowledge-Intensive Sectors. <em>Journal of the Knowledge Economy</em>, 18(1), 27. <a href="https://doi.org/10.1007/s13132-026-03504-7" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="markets">
+      <div class="pub-item" data-themes="markets" data-q="Q1" data-ajg="2">
         <div class="pub-num">7</div>
         <div class="pub-text">Gkouskos, G., <strong>Agiropoulos, C.</strong> &amp; Galanos, G. (2026). Equity-Market Closures and Cryptocurrency Volatility. <em>International Review of Economics and Finance</em>, 112, 106070. <a href="https://doi.org/10.1016/j.iref.2026.106070" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="digital">
+      <div class="pub-item" data-themes="digital" data-q="Q1" data-ajg="1">
         <div class="pub-num">8</div>
         <div class="pub-text"><strong>Agiropoulos, C.</strong>, Drivas, K., Galanos, G. &amp; Agiakloglou, N. (2026). How cannibalization effects shape trademark renewal decisions at the firm level. <em>Journal of Industrial and Business Economics</em>, 53(4), 2081–2100. <a href="https://doi.org/10.1007/s40812-026-00427-x" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="digital markets">
+      <div class="pub-item" data-themes="digital markets" data-q="Q2" data-ajg="1">
         <div class="pub-num">9</div>
         <div class="pub-text">Gkouskos, G., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2026). Financial Technology, Artificial Intelligence and Machine Learning: Is the Digital Economy the New Economy? <em>Economies</em>, 14(8), 296. <a href="https://doi.org/10.3390/economies14080296" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="digital fiscal">
+      <div class="pub-item" data-themes="digital fiscal" data-q="Q2" data-ajg="2">
         <div class="pub-num">10</div>
         <div class="pub-text">Gkouskos, G., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2026). Measuring the Digital Economy for Policy Modeling: Evidence from Sectoral Value Added in OECD Economies. <em>Journal of Policy Modeling</em>, 48(6), 107070. <a href="https://doi.org/10.1016/j.jpolmod.2026.107070" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="digital structural">
+      <div class="pub-item" data-themes="digital structural" data-q="Q1" data-ajg="2">
         <div class="pub-num">11</div>
         <div class="pub-text"><strong>Agiropoulos, C.</strong>, Vlachou, M., Drivas, K. &amp; Michaelides, P.G. (2026). Regional and country home bias in knowledge flows. <em>Journal of Economic Studies</em>, 1–24. <a href="https://doi.org/10.1108/jes-10-2025-0822" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="digital structural">
+      <div class="pub-item" data-themes="digital structural" data-q="Q1" data-ajg="none">
         <div class="pub-num">12</div>
         <div class="pub-text">Vlachou, M., <strong>Agiropoulos, C.</strong>, Drivas, K. &amp; Michaelides, P.G. (2026). Science and Technology Relatedness: Evidence from US Regions. <em>Technology in Society</em>, 86, 103310. <a href="https://doi.org/10.1016/j.techsoc.2026.103310" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="structural population">
+      <div class="pub-item" data-themes="structural population" data-q="Q4" data-ajg="1">
         <div class="pub-num">13</div>
         <div class="pub-text">Galanos, G., <strong>Agiropoulos, C.</strong>, Kyrlis, I. &amp; Zlatini, K. (2026). From coal to green: skills pathways for key emerging sectors in just transition regions. <em>World Review of Entrepreneurship, Management and Sustainable Development</em>, 22(2), 1–37. <a href="https://www.inderscience.com/info/inarticle.php?artid=153350" target="_blank" rel="noopener">Inderscience</a>. <a href="https://doi.org/10.1504/wremsd.2026.153350" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="structural">
+      <div class="pub-item" data-themes="structural" data-q="Q4" data-ajg="none">
         <div class="pub-num">14</div>
         <div class="pub-text">Letsou, E.Z., <strong>Agiropoulos, C.L.</strong>, Efthimiou, S.G., &amp; Pantelidis, P.I. (2025). Macroeconomic determinants of European outward foreign direct investment. <em>Risk Governance and Control</em>, 15(1), 8–15. <a href="https://doi.org/10.22495/rgcv15i1p1" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="population">
+      <div class="pub-item" data-themes="population" data-q="none" data-ajg="none">
         <div class="pub-num">15</div>
         <div class="pub-text">Poufinas, T., Chen, J.M., <strong>Agiropoulos, C.</strong> &amp; Galanos, G. (2024). No Country for Old Men (or Women): The Impact of Migration on Pension Funding Adequacy and Sustainability. <em>Theoretical Economics Letters</em>, 14(3), 1373–1404. <a href="https://doi.org/10.4236/tel.2024.143067" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="structural">
+      <div class="pub-item" data-themes="structural" data-q="none" data-ajg="none">
         <div class="pub-num">16</div>
         <div class="pub-text"><strong>Agiropoulos, C.</strong> (2024). A Quantitative Analysis of the Impact of European Promotion Banks on the Competition of EU Countries Through Linear Conventional and Machine Learning Methods. <em>SPOUDAI Journal of Economics and Business</em>.</div>
       </div>
-      <div class="pub-item" data-themes="tourism structural">
+      <div class="pub-item" data-themes="tourism structural" data-q="Q3" data-ajg="none">
         <div class="pub-num">17</div>
         <div class="pub-text"><strong>Agiropoulos, C.</strong>, Chen, J.M., Galanos, G. &amp; Poufinas, T. (2024). Exploring Regional Determinants of Tourism Success in the Eurozone: An Unsupervised Machine Learning Approach. <em>Engineering Proceedings</em>, 68(1), 53. <a href="https://doi.org/10.3390/engproc2024068053" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="fiscal structural">
+      <div class="pub-item" data-themes="fiscal structural" data-q="Q3" data-ajg="none">
         <div class="pub-num">18</div>
         <div class="pub-text"><strong>Agiropoulos, C.</strong>, Chen, J.M., Poufinas, T. &amp; Galanos, G. (2024). Shadows of Resilience: Exploring the Impact of the Shadow Economy on Economic Stability. <em>Engineering Proceedings</em>, 68(1), 44. <a href="https://doi.org/10.3390/engproc2024068044" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="regulation">
+      <div class="pub-item" data-themes="regulation" data-q="Q3" data-ajg="1">
         <div class="pub-num">19</div>
         <div class="pub-text">Siopi, E., Poufinas, T., Chen, J.M., &amp; <strong>Agiropoulos, C.</strong> (2023). Can Regulation Affect the Solvency of Insurers? New Evidence from European Insurers. <em>International Advances in Economic Research</em>, 29(1–2), 15–30. <a href="https://doi.org/10.1007/s11294-023-09867-w" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="fiscal">
+      <div class="pub-item" data-themes="fiscal" data-q="none" data-ajg="none">
         <div class="pub-num">20</div>
         <div class="pub-text">Poufinas, T., Laskareli, A. &amp; <strong>Agiropoulos, C.</strong> (2023). Decreasing Corruption and Increasing Competitiveness through E-Government. <em>Theoretical Economics Letters</em>, 13(2), 310–331. <a href="https://doi.org/10.4236/tel.2023.132020" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="markets methods">
+      <div class="pub-item" data-themes="markets methods" data-q="Q3" data-ajg="none">
         <div class="pub-num">21</div>
         <div class="pub-text">Chen, J.M. &amp; <strong>Agiropoulos, C.</strong> (2023). Hints of Earlier and Other Creation: Unsupervised Machine Learning in Financial Time-Series Analysis. <em>Engineering Proceedings</em>, 39, 42. <a href="https://doi.org/10.3390/engproc2023039042" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="markets structural">
+      <div class="pub-item" data-themes="markets structural" data-q="Q2" data-ajg="3">
         <div class="pub-num">22</div>
         <div class="pub-text"><strong>Agiropoulos, C.</strong>, Polemis, M., Siopsis, M. &amp; Karkalakos, S. (2022). Revisiting the finance-growth nexus: A socioeconomic approach. <em>International Journal of Finance and Economics</em>, 27(3), 2762–2783. <a href="https://doi.org/10.1002/ijfe.2297" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="methods">
+      <div class="pub-item" data-themes="methods" data-q="Q3" data-ajg="1">
         <div class="pub-num">23</div>
         <div class="pub-text">Agiakloglou, C. &amp; <strong>Agiropoulos, C.</strong> (2022). Dealing with serially correlated errors in the context of spurious regression for two independent stationary AR(1) processes. <em>Applied Economics Letters</em>, 29(7), 619–625. <a href="https://doi.org/10.1080/13504851.2021.1881427" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="fiscal structural">
+      <div class="pub-item" data-themes="fiscal structural" data-q="Q3" data-ajg="1">
         <div class="pub-num">24</div>
         <div class="pub-text">Poufinas, T., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2021). The Impact of Competitiveness on the Shadow Economy. <em>International Advances in Economic Research</em>, 27(1), 29–46. <a href="https://doi.org/10.1007/s11294-021-09820-9" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="structural">
+      <div class="pub-item" data-themes="structural" data-q="Q3" data-ajg="1">
         <div class="pub-num">25</div>
         <div class="pub-text"><strong>Agiropoulos, C.</strong>, Galanos, G. &amp; Poufinas, T. (2021). Entrepreneurship, Income Inequality and Public Spending: A Spatial Analysis into Regional Determinants of Growing Firms in Greece. <em>International Advances in Economic Research</em>, 27(3), 197–218. <a href="https://doi.org/10.1007/s11294-021-09832-5" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="fiscal markets">
+      <div class="pub-item" data-themes="fiscal markets" data-q="none" data-ajg="none">
         <div class="pub-num">26</div>
         <div class="pub-text">Papadimitriou, P., Poufinas, T., Galanos, G. &amp; <strong>Agiropoulos, C.</strong> (2021). Investigating if the Financial Markets Performance Affects the Shadow Economy: Additional Evidence From EU Countries. <em>International Journal of Financial Research</em>, 12(5), 130. <a href="https://doi.org/10.5430/ijfr.v12n5p130" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="markets structural">
+      <div class="pub-item" data-themes="markets structural" data-q="none" data-ajg="none">
         <div class="pub-num">27</div>
         <div class="pub-text">Galanos, G., Poufinas, T. &amp; <strong>Agiropoulos, C.</strong> (2021). Investigating the Relationship between Country Competitiveness and Financial Market Development in Times of Crisis. <em>Research in World Economy</em>, 12(4). <a href="https://doi.org/10.5430/rwe.v12n4p38" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="fiscal">
+      <div class="pub-item" data-themes="fiscal" data-q="none" data-ajg="none">
         <div class="pub-num">28</div>
         <div class="pub-text">Chen, J., Poufinas, T., <strong>Agiropoulos, C.</strong> &amp; Galanos, G. (2020). Principles of Political Economy and the Taxation of Nations: Econometric and Machine-Learning Evaluation of Tariffs. <em>Michigan State Law Review</em>, 2020, 1361.</div>
       </div>
-      <div class="pub-item" data-themes="structural">
+      <div class="pub-item" data-themes="structural" data-q="none" data-ajg="none">
         <div class="pub-num">29</div>
         <div class="pub-text">Makridakis, T., <strong>Agiropoulos, C.</strong> &amp; Karkalakos, S. (2018). Growth, Electric Power Consumption Externalities and Patterns of Localization of Emissions. <em>Journal of Economics, Management and Trade</em>, 21(12), 1–15. <a href="https://doi.org/10.9734/jemt/2018/44455" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="methods">
+      <div class="pub-item" data-themes="methods" data-q="Q3" data-ajg="1">
         <div class="pub-num">30</div>
         <div class="pub-text">Agiakloglou, C. &amp; <strong>Agiropoulos, C.</strong> (2016). The balance between size and power in testing for linear association for two stationary AR(1) processes. <em>Applied Economics Letters</em>, 23(4), 230–234. <a href="https://doi.org/10.1080/13504851.2015.1066486" target="_blank" rel="noopener">DOI</a>.</div>
       </div>
-      <div class="pub-item" data-themes="markets">
+      <div class="pub-item" data-themes="markets" data-q="none" data-ajg="none">
         <div class="pub-num">31</div>
         <div class="pub-text">Agiakloglou, C. &amp; <strong>Agiropoulos, C.</strong> (2011). The sensitivity of Value-at-Risk estimates using Monte Carlo approach. <em>SPOUDAI Journal of Economics and Business</em>, 61(1–2), 7–12.</div>
       </div>
@@ -1238,47 +1300,73 @@
         async src="//gc.zgo.at/count.js"></script>
 <script>
 (function () {
+  // One filter for the publication list, driven by the theme cards (data-themes) and by
+  // the quality-panel segments (data-q = Scimago quartile, data-ajg = AJG rating).
   var cards = document.querySelectorAll('.theme-card');
+  var segs = document.querySelectorAll('.seg[data-filter]');
   var items = document.querySelectorAll('.pub-item');
   var cats = document.querySelectorAll('.pub-category');
   var bar = document.getElementById('theme-filter');
   var barTitle = document.getElementById('theme-filter-title');
   var barCount = document.getElementById('theme-filter-count');
   var clear = document.getElementById('theme-filter-clear');
-  if (!bar || !cards.length) return;
-  function apply(theme) {
-    var shown = 0;
+  if (!bar) return;
+  var ATTR = { theme: 'data-themes', q: 'data-q', ajg: 'data-ajg' };
+  function titleFor(kind, value) {
+    if (kind === 'theme') {
+      var card = document.querySelector('.theme-card[data-theme="' + value + '"]');
+      return card ? card.getAttribute('data-title') : value;
+    }
+    var seg = document.querySelector('.seg[data-filter="' + kind + '"][data-value="' + value + '"]');
+    var name = seg ? seg.getAttribute('data-title') : value;
+    return kind === 'q' ? (value === 'none' ? 'Articles in journals not indexed by Scimago' : 'Articles in Scimago ' + name + ' journals')
+                        : (value === 'none' ? 'Articles in journals not listed in AJG 2024' : 'Articles in ' + name + ' journals');
+  }
+  function apply(kind, value) {
+    var shown = 0, attr = ATTR[kind];
     items.forEach(function (it) {
-      var hit = !theme || (' ' + (it.getAttribute('data-themes') || '') + ' ').indexOf(' ' + theme + ' ') !== -1;
+      var hit = !kind || (' ' + (it.getAttribute(attr) || '') + ' ').indexOf(' ' + value + ' ') !== -1;
       it.classList.toggle('theme-hidden', !hit);
       if (hit) shown++;
     });
     cats.forEach(function (c) {
-      c.classList.toggle('theme-hidden', !!theme && !c.querySelector('.pub-item:not(.theme-hidden)'));
+      c.classList.toggle('theme-hidden', !!kind && !c.querySelector('.pub-item:not(.theme-hidden)'));
     });
-    cards.forEach(function (c) { c.classList.toggle('active', c.getAttribute('data-theme') === theme); });
-    if (theme) {
-      var card = document.querySelector('.theme-card[data-theme="' + theme + '"]');
-      barTitle.textContent = card ? card.getAttribute('data-title') : theme;
+    cards.forEach(function (c) { c.classList.toggle('active', kind === 'theme' && c.getAttribute('data-theme') === value); });
+    segs.forEach(function (s) {
+      var on = s.getAttribute('data-filter') === kind && s.getAttribute('data-value') === value;
+      s.classList.toggle('active', on);
+      s.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (kind) {
+      barTitle.textContent = titleFor(kind, value);
       barCount.textContent = '(' + shown + ' entries)';
       bar.hidden = false;
-      if (history.replaceState) history.replaceState(null, '', '#publications?theme=' + theme);
+      if (history.replaceState) history.replaceState(null, '', '#publications?' + kind + '=' + value);
     } else {
       bar.hidden = true;
-      if (history.replaceState && location.hash.indexOf('theme=') !== -1) history.replaceState(null, '', '#publications');
+      if (history.replaceState && /(theme|q|ajg)=/.test(location.hash)) history.replaceState(null, '', '#publications');
     }
   }
   cards.forEach(function (c) {
     function go() {
-      apply(c.getAttribute('data-theme'));
+      apply('theme', c.getAttribute('data-theme'));
       document.getElementById('publications').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
     c.addEventListener('click', go);
     c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   });
+  segs.forEach(function (s) {
+    s.addEventListener('click', function () {
+      var kind = s.getAttribute('data-filter'), value = s.getAttribute('data-value');
+      if (s.classList.contains('active')) { apply(null); return; }
+      apply(kind, value);
+      bar.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
   clear.addEventListener('click', function () { apply(null); });
-  var m = location.hash.match(/theme=([a-z]+)/);
-  if (m) apply(m[1]);
+  var m = location.hash.match(/(theme|q|ajg)=([A-Za-z0-9*]+)/);
+  if (m) apply(m[1], m[2]);
 })();
 </script>
 </body>
