@@ -225,13 +225,12 @@ RAMP = ["#0f2b46", "#1d5a85", "#3a8fca", "#8fc1e3"]
 NONE_CLASS = "seg-none"
 
 
-def _segments(counts: list[tuple], kind: str, total: int, label_of) -> tuple[str, str]:
+def _segments(counts: list[tuple], kind: str, label_of) -> tuple[str, str]:
     """Tall segmented bar + legend. counts = [(level, n)] in display order, n > 0 only."""
     blocks, legend = [], []
     ramp_i = 0
     for level, n in counts:
         name = label_of(level)
-        share = round(100 * n / total)
         if level is None:
             style, cls = "", f"seg {NONE_CLASS}"
         else:
@@ -240,7 +239,7 @@ def _segments(counts: list[tuple], kind: str, total: int, label_of) -> tuple[str
             ink = "#ffffff" if colour in RAMP[:3] else "#13222f"
             style, cls = f"background:{colour};color:{ink};", "seg"
         value = level or "none"
-        tip = f"{name}: {n} of {total} articles ({share}%)"
+        tip = f"{name}: {n} article{'s' if n != 1 else ''}"
         blocks.append(
             f'<button type="button" class="{cls}" style="flex:{n} 1 0;{style}" '
             f'data-filter="{kind}" data-value="{value}" data-title="{esc(name)}" '
@@ -272,11 +271,13 @@ def build_quality(data: dict) -> str:
         kpis.append(kpi(cit, "Google Scholar citations"))
 
     def counts(values, levels):
-        return [(lv, values.count(lv)) for lv in levels if values.count(lv)]
+        # unranked venues (not indexed / not listed) stay out of the bars by design (ΧΑ 25/12/2026);
+        # those articles remain in the publication list below
+        return [(lv, values.count(lv)) for lv in levels if lv is not None and values.count(lv)]
 
-    sjr_bar, sjr_leg = _segments(counts(sjr, SJR_LEVELS), "q", total,
+    sjr_bar, sjr_leg = _segments(counts(sjr, SJR_LEVELS), "q",
                                  lambda lv: lv or "Not indexed")
-    ajg_bar, ajg_leg = _segments(counts(ajg, AJG_LEVELS), "ajg", total,
+    ajg_bar, ajg_leg = _segments(counts(ajg, AJG_LEVELS), "ajg",
                                  lambda lv: f"AJG {lv.rstrip('*')}\u2605{'*' if lv.endswith('*') else ''}" if lv else "Not listed")
 
     rr = [w for w in data.get("working_papers", []) if w.get("status") == "revise_resubmit"]
@@ -290,7 +291,8 @@ def build_quality(data: dict) -> str:
     for a in arts:
         by_venue[a["venue"]] = by_venue.get(a["venue"], 0) + 1
     order = {lv: i for i, lv in enumerate(SJR_LEVELS)}
-    rows = sorted(by_venue.items(), key=lambda kv: (order[ranks[kv[0]]["sjr"]], -kv[1], kv[0]))
+    rows = sorted(((v, n) for v, n in by_venue.items() if ranks[v]["sjr"] or ranks[v]["ajg"]),
+                  key=lambda kv: (order[ranks[kv[0]]["sjr"]], -kv[1], kv[0]))
     trs = "".join(
         f"<tr><td>{esc(v)}</td><td>{n}</td><td>{ranks[v]['sjr'] or '&ndash;'}</td>"
         f"<td>{(ranks[v]['ajg'] + '&#9733;') if ranks[v]['ajg'] else '&ndash;'}</td></tr>"
