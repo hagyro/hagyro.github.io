@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Bologna 2026 — Πλήρης Χάρτης Ταξιδιού (43 σημεία)</name>
+    <description>Όλα τα 17 σημεία της λίστας Bologna + τα 26 νέα σημεία του προγράμματος (27–31 Δεκεμβρίου 2026).</description>
+    <Folder>
+      <name>1. Διαμονή &amp; Drop-off</name>
+      <Placemark>
+        <name>San Martino Luxury Apartments (Διαμέρισμά μας)</name>
+        <description>Τηλ: +39 051 1961 4423 · Check-in 15:00 / Check-out 10:00</description>
+        <address>1 Piazza San Martino, 40126 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.34625,44.496583,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Drop-off Αποσκευών — Design Club Collection</name>
+        <description>Drop-off βαλιτσών από 10:00 π.μ. · Χτυπάμε κουδούνι «portiere» στην είσοδο (4-5' από το σπίτι)</description>
+        <address>Via Nazario Sauro, 25, 40121 Bologna BO, Italy</address>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>2. Αξιοθέατα, Αρχιτεκτονική &amp; Πολιτισμός</name>
+      <Placemark>
+        <name>Piazza Maggiore</name>
+        <description>[Λίστα Maps] Καρδιά της Μπολόνια, San Petronio &amp; Fontana del Nettuno (7' από σπίτι)</description>
+        <address>Piazza Maggiore, 40124 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3432071,44.493945,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cinema Modernissimo &amp; Galleria Modernissimo</name>
+        <description>[Λίστα Maps] Υπόγειος ιστορικός κινηματογράφος Cineteca (έκθεση Viva Varda! · Κυρ 10-20, Δευ/Τετ 14-20, κλειστό Τρι)</description>
+        <address>Piazza Re Enzo, 1, 40125 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3439441,44.4945341,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Piazza Santo Stefano (7 Εκκλησίες)</name>
+        <description>[Λίστα Maps] 7 Εκκλησίες Τρι-Κυρ 09:30-12:30 &amp; 14:30-19:00 (κλειστές Δευ) · Σημείωση: παζάρι αντικών 2η Κυριακή</description>
+        <address>Piazza Santo Stefano, 40125 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3482658,44.4922731,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sanctuary of the Madonna of San Luca</name>
+        <description>[Λίστα Maps] Portico di San Luca (666 καμάρες UNESCO) · San Luca Express από Piazza Galvani (15 €)</description>
+        <address>Via di San Luca, 36, 40135 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.2980641,44.4791156,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Casetta dell'Artista — Giulia Sollai</name>
+        <description>[Λίστα Maps] Ατελιέ/B&amp;B Giulia Sollai · Επίσκεψη κατόπιν συνεννόησης (5' από σπίτι)</description>
+        <address>Via Irnerio, 35, 40126 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3506234,44.4995595,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Finestrella di Via Piella</name>
+        <description>«Μικρή Βενετία» της Μπολόνια · 2' με τα πόδια από το διαμέρισμα</description>
+        <address>Via Piella, 18, 40126 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Palazzo dell'Archiginnasio &amp; Teatro Anatomico</name>
+        <description>Teatro Anatomico 10:00-18:00 · Θέλει εισιτήριο online</description>
+        <address>Piazza Galvani, 1, 40124 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Torre dell'Orologio (Πύργος Ρολογιού)</name>
+        <description>360° θέα (οι Δύο Πύργοι Asinelli/Garisenda είναι κλειστοί) · Υποχρεωτική προκράτηση ώρας online (10 €)</description>
+        <address>Piazza Maggiore, 6, 40124 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Σχολή Αρχιτεκτονικής &amp; Μηχανικών UniBo</name>
+        <description>Dipartimento di Architettura / Ingegneria Edile-Architettura (κτήριο Giuseppe Vaccaro 1935) · Στον δρόμο για San Luca (δίπλα σε Porta Saragozza)</description>
+        <address>Viale del Risorgimento, 2, 40136 Bologna BO, Italy</address>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>3. Βιβλιοπωλεία, Τυριά/Αλλαντικά (Sottovuoto) &amp; Βινύλιο</name>
+      <Placemark>
+        <name>Libreria Giannino Stoppani</name>
+        <description>[Λίστα Maps] Εικονογραφημένο/νεανικό βιβλιοπωλείο (ανοιχτό και Κυριακή 10-13 &amp; 15:30-19:30)</description>
+        <address>Via Rizzoli, 1/F, 40124 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3432352,44.4945162,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Libreria Nanni</name>
+        <description>[Λίστα Maps] Ιστορικό βιβλιοπωλείο υπό τη στοά δίπλα στο Archiginnasio (Δευ-Σαβ 09:30-19:30, κλειστό Κυρ)</description>
+        <address>Via de' Musei, 8, 40124 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3441327,44.4931301,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Modo Infoshop</name>
+        <description>[Λίστα Maps] Ανεξάρτητο βιβλιοπωλείο/δισκάδικο (Τρι-Σαβ 10-21, κλειστό Δευ · 4' από σπίτι)</description>
+        <address>Via Mascarella, 24/B, 40126 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3494809,44.4988158,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>inuit Bookshop</name>
+        <description>[Λίστα Maps] Comics, risograph prints &amp; art books (Δευ-Παρ ~09-17 · 6' από σπίτι)</description>
+        <address>Via Petroni, 13/A, 40126 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3516234,44.4950412,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Salumeria di Bruno e Franco</name>
+        <description>Νο.1 ντόπια salumeria για τυριά/αλλαντικά &amp; τορτελίνι sottovuoto · 2' από σπίτι! (Δευ-Σαβ 08:30-13:30 &amp; 16:30-19:30, κλειστό Κυρ)</description>
+        <address>Via Guglielmo Oberdan, 16, 40126 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Salumeria Simoni</name>
+        <description>Ιστορική από 1960: μορταδέλα, Salame Rosa, Culatello, Parmigiano sottovuoto (Δευ-Πεμ 08-13:30 &amp; 16:30-19, κλειστό Κυρ)</description>
+        <address>Via Drapperie, 5/2a, 40124 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Tamburini</name>
+        <description>Θεσμός από 1932 · Συνεχές ωράριο Δευ-Σαβ 09-20, Κυρ 10-18:30 · Sottovuoto &amp; μεσημεριανό</description>
+        <address>Via Caprarie, 1, 40124 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>La Baita – Vecchia Malga</name>
+        <description>Τυριά (Re Nero, τρούφα) &amp; αλλαντικά · Συνεχές ωράριο 09:00-23:00</description>
+        <address>Via Pescherie Vecchie, 3/A, 40124 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>SEMM Music Store (Βινύλιο Lucio Dalla)</name>
+        <description>Σουβενίρ Giulia Sollai: βινύλιο Lucio Dalla · 3' από το διαμέρισμα</description>
+        <address>Via Guglielmo Oberdan, 24/F, 40126 Bologna BO, Italy</address>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>4. Πρωινά, Brunch, Καφές &amp; Σούπερ Μάρκετ</name>
+      <Placemark>
+        <name>Zoo (Brunch / Café / Design Shop)</name>
+        <description>[Λίστα Maps] Δημιουργικό brunch/café για όλη την οικογένεια (10-19, κλειστό Τρι)</description>
+        <address>Strada Maggiore, 50/A, 40125 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3528397,44.4918364,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Papparè (Brunch για τα παιδιά)</name>
+        <description>Pancakes, αυγά, avocado toast, smoothies (Δευ-Σαβ 08-19, Κυρ 09-19 · 3-4' από σπίτι)</description>
+        <address>Via de' Giudei, 2/d, 40126 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Forno Brisa (Φούρνος)</name>
+        <description>Brioches, cinnamon rolls, focaccia, pizza al taglio · Από 07:30, πάνω στον δρόμο για Bologna Centrale</description>
+        <address>Via Galliera, 34/d, 40121 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Caffè Terzi</name>
+        <description>Κορυφαίος specialty καφές της Ιταλίας · 2' από σπίτι (08:00-18:00)</description>
+        <address>Via Guglielmo Oberdan, 10/d, 40126 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Pasticceria Impero</name>
+        <description>Κλασικό ιταλικό πρωινό, cornetti &amp; γλυκά (07:30-21:00)</description>
+        <address>Via Caprarie, 4/e, 40124 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Conad City (Σούπερ Μάρκετ)</name>
+        <description>Σούπερ μάρκετ 1-2' από το διαμέρισμα (ανοιχτό και Κυριακή ~09:00-20:00/21:00)</description>
+        <address>Via Guglielmo Oberdan, 37, 40126 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Pam Local (Σούπερ Μάρκετ έως 22:00)</name>
+        <description>Σούπερ μάρκετ 4' από το διαμέρισμα (ανοιχτό και Κυριακή 09:00-22:00)</description>
+        <address>Via Irnerio, 24, 40126 Bologna BO, Italy</address>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>5. Εστιατόρια, Μπαρ &amp; Gelato (Bologna)</name>
+      <Placemark>
+        <name>Cantina Bentivoglio (Live Jazz &amp; Δείπνο)</name>
+        <description>[Λίστα Maps] Live jazz &amp; μπολονέζικη κουζίνα από 20:00 · 3' από σπίτι · ΘΕΛΕΙ ΚΡΑΤΗΣΗ</description>
+        <address>Via Mascarella, 4/B, 40126 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3490845,44.4980026,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ristorante Donatello</name>
+        <description>[Λίστα Maps] Ιστορικό από 1903 · 2' από σπίτι · Κυρ μόνο μεσημέρι (12-14:30), κλειστό Τρι · ΘΕΛΕΙ ΚΡΑΤΗΣΗ</description>
+        <address>Via Augusto Righi, 8, 40126 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3447423,44.49913,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Camera con Vista (Aperitivo / Bistrot)</name>
+        <description>[Λίστα Maps] Πάνω στην Piazza Santo Stefano · Ανοιχτό 7/7 (Κυρ από 11:00, Δευ-Τετ από 17:30)</description>
+        <address>Via Santo Stefano, 14/2a, 40125 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3478024,44.4926961,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bar Volare</name>
+        <description>[Λίστα Maps] Εμβληματικό 60s μπαρ δίπλα στο Mercato delle Erbe · Καθημερινά 18:00-02:00</description>
+        <address>Via Belvedere, 10/A, 40121 Bologna BO, Italy</address>
+        <Point>
+          <coordinates>11.3376842,44.4963869,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Osteria dell'Orsa</name>
+        <description>Αυθεντικό χαλαρό δείπνο χωρίς κράτηση (12:30-23:00) · 2' από το σπίτι</description>
+        <address>Via Mentana, 1, 40126 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Trattoria Serghei</name>
+        <description>Θρυλική μικρή trattoria · 2' από το σπίτι · ΘΕΛΕΙ ΚΡΑΤΗΣΗ</description>
+        <address>Via Piella, 12, 40126 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Sfoglia Rina</name>
+        <description>Φρέσκα χειροποίητα ζυμαρικά &amp; tortelloni · 09:00-21:00</description>
+        <address>Via Castiglione, 5/b, 40124 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Mercato delle Erbe</name>
+        <description>Σκεπαστή αγορά φαγητού &amp; εστιατόρια (Δευ-Πεμ 07-00, κλειστή Κυριακή)</description>
+        <address>Via Ugo Bassi, 25, 40121 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Cremeria Cavour (Gelato)</name>
+        <description>Κορυφαίο παγωτό · Καθημερινά έως 22:00</description>
+        <address>Piazza Cavour, 1/D, 40124 Bologna BO, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Cremeria Santo Stefano (Gelato)</name>
+        <description>Κορυφαίο παγωτό · Τρι-Κυρ 11:00-22:30 (κλειστό Δευτέρα)</description>
+        <address>Via Santo Stefano, 70/C, 40125 Bologna BO, Italy</address>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>6. Εκδρομές: Ραβέννα, Φεράρα &amp; Reggio Emilia</name>
+      <Placemark>
+        <name>Ravenna (Κέντρο)</name>
+        <description>[Λίστα Maps] 1ω10' τρένο από Bologna Centrale · Ψηφιδωτά UNESCO &amp; stampe a ruggine</description>
+        <address>Ravenna, Province of Ravenna, Italy</address>
+        <Point>
+          <coordinates>12.2034957,44.418441,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Basilica di San Vitale &amp; Galla Placidia (Ραβέννα)</name>
+        <description>Μνημεία UNESCO 10:00-17:00 (τελ. είσοδος 16:30) · Online pass ravennamosaici.it</description>
+        <address>Via San Vitale, 17, 48121 Ravenna RA, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Ferrara (Castello Estense)</name>
+        <description>[Λίστα Maps] 1ω10' από Ραβέννα · 30' τρένο επιστροφή Μπολόνια (έως ~23:23) · Κάστρο κλειστό μέσα Τρίτη</description>
+        <address>Largo Castello, 1, 44121 Ferrara FE, Italy</address>
+        <Point>
+          <coordinates>11.6175537,44.83925,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Trattoria da Noemi (Δείπνο Φεράρα)</name>
+        <description>Michelin Bib Gourmand · Ανοιχτή Τρίτη βράδυ 19:30-22:30 (cappellacci di zucca) · ΘΕΛΕΙ ΚΡΑΤΗΣΗ</description>
+        <address>Via Ragno, 31, 44121 Ferrara FE, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Osteria I Quattro Angeli (Δείπνο Φεράρα)</name>
+        <description>Μπροστά στο φωταγωγημένο Castello Estense · Ανοιχτή Τρίτη 19:00-23:00 · ΘΕΛΕΙ ΚΡΑΤΗΣΗ</description>
+        <address>Largo Castello, 24, 44121 Ferrara FE, Italy</address>
+      </Placemark>
+      <Placemark>
+        <name>Reggio Emilia (Εναλλακτική)</name>
+        <description>[Λίστα Maps] 45' τρένο από Bologna Centrale · Musei Civici</description>
+        <address>Reggio Emilia, Province of Reggio Emilia, Italy</address>
+        <Point>
+          <coordinates>10.6346153,44.7030966,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

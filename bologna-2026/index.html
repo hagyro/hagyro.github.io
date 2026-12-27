@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Πρόγραμμα Ταξιδιού — Μπολόνια (27–31 Δεκεμβρίου 2026)</title>
+<style>
+  :root {
+    --bg: #f5f3ee;
+    --card: #ffffff;
+    --surface: #faf8f4;
+    --border: #e4dfd5;
+    --border-strong: #cfc8ba;
+    --text: #1c232d;
+    --muted: #5d6775;
+    --bologna: #8e3322;
+    --bologna-dark: #6b2215;
+    --bologna-soft: #faeae6;
+    --navy: #172b42;
+    --navy-soft: #eaf0f7;
+    --pine: #1e5b47;
+    --pine-soft: #e6f4ee;
+    --amber: #966012;
+    --amber-soft: #fdf3df;
+    --purple: #5b3a7d;
+    --purple-soft: #f2ecf8;
+    --danger: #b91c1c;
+    --radius: 12px;
+    --shadow: 0 1px 3px rgba(23, 43, 66, 0.06), 0 6px 18px rgba(23, 43, 66, 0.045);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.48;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 18px 68px;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #2b1714 0%, #682419 52%, #8c3424 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 22px 24px 20px;
+    box-shadow: 0 10px 28px rgba(72, 24, 16, 0.22);
+    margin-bottom: 14px;
+  }
+
+  .hero-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .hero-top > div:first-child { flex: 1 1 360px; min-width: 0; }
+
+  .hero h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .hero-sub {
+    margin: 0;
+    font-size: 13.5px;
+    color: rgba(255,255,255,0.85);
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .trip-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .trip-pill {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    max-width: 100%;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 16px;
+    padding: 5px 12px;
+    font-size: 12.5px;
+    line-height: 1.35;
+    color: #fff;
+    text-decoration: none;
+  }
+  a.trip-pill:hover { background: rgba(255,255,255,0.22); }
+  .trip-pill strong { font-weight: 600; }
+
+  .progress-wrap {
+    margin-top: 15px;
+    background: rgba(0,0,0,0.18);
+    border-radius: 10px;
+    padding: 11px 14px;
+  }
+
+  .progress-stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 7px;
+  }
+
+  .progress-main { font-weight: 600; font-size: 14px; }
+  .progress-mini { display: flex; flex-wrap: wrap; gap: 14px; color: rgba(255,255,255,0.86); font-size: 12.5px; }
+
+  .bar {
+    height: 8px;
+    background: rgba(255,255,255,0.22);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #f2be68 0%, #8be4be 100%);
+    border-radius: 999px;
+    transition: width 0.25s ease;
+  }
+
+  /* Buttons */
+  .btn {
+    appearance: none;
+    border: 1px solid var(--border-strong);
+    background: #fff;
+    color: var(--text);
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.15s, border-color 0.15s, transform 0.05s;
+    font-family: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn:hover { background: #f3f1ec; border-color: #b7b0a1; }
+  .btn:active { transform: translateY(1px); }
+
+  .btn-hero {
+    background: rgba(255,255,255,0.14);
+    border-color: rgba(255,255,255,0.28);
+    color: #fff;
+  }
+  .btn-hero:hover { background: rgba(255,255,255,0.24); border-color: rgba(255,255,255,0.45); }
+
+  .btn-primary {
+    background: var(--bologna);
+    border-color: var(--bologna);
+    color: #fff;
+  }
+  .btn-primary:hover { background: var(--bologna-dark); border-color: var(--bologna-dark); }
+
+  .btn-sm { padding: 5px 9px; font-size: 12px; border-radius: 7px; }
+  .btn-xs { padding: 3px 8px; font-size: 11.5px; border-radius: 6px; }
+  .btn-danger { color: var(--danger); border-color: #f0c9c9; }
+  .btn-danger:hover { background: #fef2f2; border-color: #dc2626; }
+
+  /* SOS Info Accordion */
+  .briefing {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--bologna);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+    overflow: hidden;
+  }
+
+  .briefing-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 16px;
+    background: var(--surface);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .briefing-head h2 {
+    margin: 0;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--bologna-dark);
+  }
+
+  .briefing-toggle {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .briefing.collapsed .briefing-body { display: none; }
+
+  .briefing-body {
+    padding: 14px 16px;
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .tip-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 12.8px;
+  }
+
+  .tip-box h3 {
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .tip-box ul {
+    margin: 0;
+    padding-left: 16px;
+  }
+  .tip-box li { margin-bottom: 4px; color: var(--text); }
+  .tip-box li:last-child { margin-bottom: 0; }
+  .tip-box strong { color: var(--bologna-dark); }
+
+  /* Quick Add */
+  .quick-add {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+
+  .quick-add-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin: 0 0 10px;
+  }
+
+  .quick-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) 82px minmax(0, 2fr) minmax(0, 1.1fr) minmax(0, 1.1fr) auto;
+    gap: 8px;
+    align-items: center;
+  }
+  .time-inp { text-align: center; font-variant-numeric: tabular-nums; }
+
+  .quick-row-2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-top: 8px;
+  }
+
+  input[type="text"], input[type="time"], input[type="url"], select, textarea {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-family: inherit;
+    color: var(--text);
+    background: #fff;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--bologna);
+    box-shadow: 0 0 0 3px rgba(142, 51, 34, 0.12);
+  }
+
+  .quick-row-2 input[type="text"] { flex: 1.4; min-width: 180px; font-size: 12.5px; padding: 7px 10px; }
+  .quick-row-2 input[type="url"] { flex: 1; min-width: 160px; font-size: 12.5px; padding: 7px 10px; }
+
+  .chk-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.8px;
+    color: var(--text);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  .chk-inline input { width: 15px; height: 15px; accent-color: var(--bologna); cursor: pointer; }
+
+  /* Sticky Day Tabs & Filters */
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(245, 243, 238, 0.95);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 11px 14px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .day-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .day-tab {
+    appearance: none;
+    border: 1px solid var(--border-strong);
+    background: #fff;
+    color: var(--text);
+    border-radius: 9px;
+    padding: 6px 11px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.14s;
+  }
+  .day-tab:hover { border-color: var(--bologna); color: var(--bologna-dark); }
+  .day-tab.active {
+    background: var(--bologna);
+    border-color: var(--bologna);
+    color: #fff;
+  }
+
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .seg-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    align-items: center;
+  }
+
+  .seg-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin-right: 3px;
+  }
+
+  .chip {
+    appearance: none;
+    border: 1px solid var(--border-strong);
+    background: #fff;
+    color: var(--text);
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.14s;
+  }
+  .chip:hover { border-color: var(--navy); }
+  .chip.active {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+  }
+
+  input[type="text"].search-box {
+    width: 200px;
+    max-width: 200px;
+    min-width: 140px;
+    padding: 5px 10px;
+    font-size: 12.8px;
+  }
+
+  /* Day Sections */
+  .days-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .day-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+
+  .day-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px 16px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .day-head-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .day-badge {
+    background: var(--bologna);
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 7px;
+    white-space: nowrap;
+  }
+  .day-badge.ideas { background: var(--navy); }
+
+  .day-title-wrap { min-width: 0; }
+  .day-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .day-sub {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  .day-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .day-count {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--navy-soft);
+    color: var(--navy);
+    white-space: nowrap;
+  }
+  .day-count.done { background: var(--pine-soft); color: var(--pine); }
+
+  .day-card.collapsed .day-body { display: none; }
+
+  /* Timeline Stop Rows */
+  .stop-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .stop {
+    display: grid;
+    grid-template-columns: 22px 68px minmax(0, 1fr) auto;
+    gap: 12px;
+    align-items: start;
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0ede5;
+    transition: background 0.12s;
+  }
+  .stop:last-child { border-bottom: none; }
+  .stop:hover { background: #fcfbf8; }
+  .stop.done { background: #fafaf8; }
+  .stop.done .stop-title { text-decoration: line-through; color: #8c95a1; }
+  .stop.done .stop-desc { color: #a1a8b2; }
+
+  .stop-check {
+    width: 19px;
+    height: 19px;
+    margin-top: 2px;
+    accent-color: var(--pine);
+    cursor: pointer;
+  }
+
+  .stop-time {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--bologna-dark);
+    background: var(--bologna-soft);
+    border-radius: 7px;
+    padding: 3px 6px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .stop-time.flex {
+    background: #f1efe9;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 11.5px;
+  }
+
+  .stop-main { min-width: 0; }
+
+  .stop-header-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .stop-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .stop-desc {
+    margin: 3px 0 0;
+    font-size: 13px;
+    color: #3c4552;
+  }
+
+  .stop-info {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    margin-top: 7px;
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 5px;
+    line-height: 1.35;
+  }
+  .tag-maps { background: #fef3c7; color: #92400e; border: 1px solid #f5d07a; font-weight: 700; }
+  .tag-sight { background: var(--navy-soft); color: var(--navy); }
+  .tag-food { background: var(--bologna-soft); color: var(--bologna-dark); }
+  .tag-drink { background: var(--amber-soft); color: var(--amber); }
+  .tag-books { background: var(--purple-soft); color: var(--purple); }
+  .tag-transit { background: #e8edf2; color: #364559; }
+  .tag-trip { background: var(--pine-soft); color: var(--pine); }
+
+  .booking-pill {
+    border: 1px solid transparent;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    transition: opacity 0.14s;
+  }
+  .booking-pill:hover { opacity: 0.85; }
+  .booking-pill.need { background: #fee2e2; color: #b91c1c; border-color: #f8b4b4; }
+  .booking-pill.booked { background: var(--pine-soft); color: var(--pine); border-color: #9dd4be; }
+  .booking-pill.walkin { background: #f2f0ea; color: var(--muted); border-color: var(--border); font-weight: 500; }
+
+  .map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--navy);
+    background: #eef3f9;
+    border: 1px solid #d4e0ee;
+    border-radius: 6px;
+    padding: 2px 8px;
+    text-decoration: none;
+  }
+  .map-link:hover { background: #dfe9f5; }
+
+  .stop-btns {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    opacity: 0.65;
+    transition: opacity 0.14s;
+  }
+  .stop:hover .stop-btns { opacity: 1; }
+
+  .icon-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1;
+  }
+  .icon-btn:hover { background: #ece8df; color: var(--text); }
+  .icon-btn.del:hover { background: #fee2e2; color: var(--danger); }
+
+  /* Inline add per day */
+  .day-add {
+    display: flex;
+    gap: 6px;
+    padding: 10px 14px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+  }
+  .day-add input.time-inp { width: 78px; flex-shrink: 0; padding: 6px 8px; font-size: 12.5px; }
+  .day-add input.txt-inp { flex: 1; min-width: 0; padding: 6px 10px; font-size: 13px; }
+  .day-add .btn { flex-shrink: 0; }
+
+  /* Bottom panels */
+  .bottom-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 14px;
+    margin-top: 18px;
+  }
+
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 16px;
+    box-shadow: var(--shadow);
+  }
+
+  .panel h3 { margin: 0 0 6px; font-size: 14.5px; color: var(--navy); }
+  .panel p.hint { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
+  .tools-stack { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  .empty-state {
+    background: var(--card);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+    padding: 28px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(18, 30, 46, 0.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+
+  .modal {
+    background: #fff;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 520px;
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 20px;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.24);
+  }
+  .modal h3 { margin: 0 0 14px; font-size: 17px; color: var(--navy); }
+  .field { margin-bottom: 10px; }
+  .field label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  .field-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--navy);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.22);
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: all 0.2s ease;
+    z-index: 200;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 960px) {
+    .briefing-body { grid-template-columns: 1fr; }
+    .quick-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .quick-grid #newTitle { grid-column: 1 / -1; }
+    .quick-grid button { grid-column: 1 / -1; justify-content: center; }
+    .bottom-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 600px) {
+    .wrap { padding: 12px 10px 56px; }
+    .hero { padding: 16px; }
+    .hero h1 { font-size: 20px; }
+    .toolbar { position: static; }
+    .stop {
+      grid-template-columns: 20px minmax(0, 1fr);
+      gap: 8px 10px;
+      padding: 11px 12px;
+    }
+    .stop-time { grid-column: 2; justify-self: start; }
+    .stop-main { grid-column: 2; }
+    .stop-btns { grid-column: 2; opacity: 1; margin-top: 4px; }
+    .day-add { flex-wrap: wrap; }
+    .day-add input.time-inp { width: 82px; }
+    .quick-row-2 input[type="text"], .quick-row-2 input[type="url"] { min-width: 0; flex-basis: 100%; }
+    input[type="text"].search-box { width: 100%; max-width: 100%; min-width: 0; flex: 1 1 100%; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    .quick-add, .toolbar, .day-add, .stop-btns, .hero-actions, .tools-panel, .toast { display: none !important; }
+    .hero { background: #682419 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .day-card { break-inside: avoid; box-shadow: none; }
+    .day-card.collapsed .day-body, .briefing.collapsed .briefing-body { display: block !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <h1>Πρόγραμμα Ταξιδιού — Μπολόνια 2026</h1>
+        <p class="hero-sub">Οικογενειακός οδηγός ημέρα προς ημέρα — με όλα τα σημεία, ωράρια &amp; χάρτες</p>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-hero" id="btnCopyPlan" title="Αντιγραφή προγράμματος για WhatsApp/SMS">Αντιγραφή προγράμματος</button>
+        <button class="btn btn-hero" id="btnSaveHtml" title="Κατεβάζει νέο αυτόνομο HTML με όλες τις αλλαγές σου ενσωματωμένες">Λήψη ενημερωμένου HTML</button>
+        <button class="btn btn-hero" id="btnPrint">Εκτύπωση</button>
+      </div>
+    </div>
+
+    <div class="trip-pills">
+      <span class="trip-pill"><strong>Άφιξη:</strong> Κυρ 27/12 09:40 BLQ (A3682)</span>
+      <span class="trip-pill"><strong>Επιστροφή:</strong> Πεμ 31/12 09:45 BLQ (A3683)</span>
+      <a class="trip-pill" href="https://www.google.com/maps/search/?api=1&query=1+Piazza+San+Martino,+40126+Bologna,+Italy" target="_blank" rel="noopener"><strong>Διαμέρισμα:</strong> San Martino Luxury Apartments (1 Piazza San Martino)</a>
+      <span class="trip-pill"><strong>Τηλ. καταλύματος:</strong> +39 051 1961 4423</span>
+      <a class="trip-pill" href="https://maps.app.goo.gl/vT62ZJeJkc5bK9r46" target="_blank" rel="noopener"><strong>Google Maps:</strong> Λίστα «Bologna» (17/17 σημεία) ↗</a>
+      <a class="trip-pill" href="https://www.kathimerini.gr/k/travel/564534907/i-mpolonia-tis-tzoylia-solai/" target="_blank" rel="noopener"><strong>Άρθρο:</strong> Καθημερινή — Giulia Sollai ↗</a>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-stats">
+        <span class="progress-main" id="progressMain">0 / 0 στάσεις ολοκληρώθηκαν</span>
+        <div class="progress-mini">
+          <span id="statBooked">Κρατήσεις έτοιμες: 0</span>
+          <span id="statNeedBook">Θέλουν κράτηση: 0</span>
+          <span id="statMaps">Από λίστα Maps: 0</span>
+        </div>
+      </div>
+      <div class="bar"><div class="bar-fill" id="progressFill"></div></div>
+    </div>
+  </header>
+
+  <section class="briefing" id="briefingCard">
+    <div class="briefing-head" id="briefingToggle">
+      <h2>SOS Πριν Φύγετε — Κρατήσεις, Ωράρια &amp; Μετακινήσεις Δεκεμβρίου 2026</h2>
+      <span class="briefing-toggle" id="briefingToggleLabel">Απόκρυψη</span>
+    </div>
+    <div class="briefing-body">
+      <div class="tip-box">
+        <h3>Τι θέλει κράτηση άμεσα (27–30/12)</h3>
+        <ul>
+          <li><strong>Cantina Bentivoglio</strong> (live jazz &amp; δείπνο — 3' από το σπίτι): κλείσε τραπέζι για Δευτέρα 28/12.</li>
+          <li><strong>Ristorante Donatello</strong> (2' από το σπίτι): κλειστό Τρίτη, Κυριακή μόνο μεσημέρι (12:00–14:30).</li>
+          <li><strong>Torre dell'Orologio</strong> (Piazza Maggiore): υποχρεωτική προκράτηση (οι Δύο Πύργοι <em>Asinelli/Garisenda</em> είναι <strong>κλειστοί</strong>).</li>
+          <li><strong>Teatro Anatomico</strong> &amp; <strong>Ραβέννα (Galla Placidia)</strong> + συνεννόηση για <strong>La Casetta dell'Artista</strong> (Via Irnerio 35).</li>
+        </ul>
+      </div>
+      <div class="tip-box">
+        <h3>Αεροδρόμιο BLQ ↔ Piazza San Martino</h3>
+        <ul>
+          <li><strong>Ταξί (προτείνεται με βαλίτσα 23kg):</strong> ~15–20 λεπτά, περίπου 22–25 € για όλους απευθείας στην πόρτα του διαμερίσματος.</li>
+          <li><strong>Marconi Express (monorail, 7,5'):</strong> ζητήστε <strong>Family Fare = 25,60 €</strong> (2 ενήλικες + έως 3 παιδιά 5–16 ετών) αντί 51,20 €! Από Bologna Centrale: 14' περπάτημα.</li>
+          <li><strong>Σουβενίρ λίστας (Giulia Sollai):</strong> βινύλιο <strong>Lucio Dalla</strong> (SEMM / Disco d'Oro), τραπεζομάντιλο <strong>a ruggine</strong> (Ρομάνια/Ραβέννα), <strong>φρέσκα τορτελίνι</strong> (Quadrilatero).</li>
+        </ul>
+      </div>
+      <div class="tip-box">
+        <h3>Κλειστές μέρες &amp; Εκδρομές</h3>
+        <ul>
+          <li><strong>Κυριακή 27/12:</strong> κλειστά Mercato delle Erbe &amp; Libreria Nanni. Ανοιχτά <strong>Cinema Modernissimo</strong> (10–20), Donatello (μεσημέρι), Stoppani, Camera con Vista.</li>
+          <li><strong>Δευτέρα 28/12:</strong> κλειστά Santo Stefano &amp; Modo Infoshop. Ανοιχτά Zoo, Archiginnasio, Libreria Nanni, San Luca, Bar Volare.</li>
+          <li><strong>Τρίτη 29/12:</strong> κλειστά Donatello, Zoo, Cinema Modernissimo &amp; Castello Estense (μέσα) — κύριο πλάνο <strong>Ραβέννα πρωί → Φεράρα απόγευμα &amp; δείπνο</strong> (τρένο επιστροφής 30', έως ~23:23). <em>Εναλλακτική ΙΙ</em>: μόνο Ραβέννα &amp; επιστροφή Μπολόνια απόγευμα.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="quick-add" aria-label="Προσθήκη νέας στάσης">
+    <p class="quick-add-title">Προσθήκη νέας στάσης ή μέρους από το Google Maps σου</p>
+    <div class="quick-grid">
+      <select id="newDay" aria-label="Ημέρα"></select>
+      <input type="text" id="newTime" class="time-inp" value="12:00" placeholder="12:00" maxlength="5" aria-label="Ώρα (24ωρη)">
+      <input type="text" id="newTitle" placeholder="Όνομα μέρους / δραστηριότητας (π.χ. Trattoria Serghei, Cremeria...)">
+      <select id="newCat" aria-label="Κατηγορία">
+        <option value="sight">Αξιοθέατο</option>
+        <option value="food">Φαγητό</option>
+        <option value="drink">Καφές / Μπαρ</option>
+        <option value="books">Βιβλιοπωλείο / Αγορές</option>
+        <option value="trip">Εκδρομή</option>
+        <option value="transit">Μετακίνηση</option>
+      </select>
+      <select id="newBooking" aria-label="Κράτηση">
+        <option value="walkin">Walk-in</option>
+        <option value="need">Θέλει κράτηση</option>
+        <option value="booked">Κλεισμένο</option>
+      </select>
+      <button class="btn btn-primary" id="btnAdd">+ Προσθήκη</button>
+    </div>
+    <div class="quick-row-2">
+      <input type="text" id="newDesc" placeholder="Σημείωση / διεύθυνση / ωράριο (προαιρετικά)">
+      <input type="url" id="newMapUrl" placeholder="Google Maps link (προαιρετικά — αν μείνει κενό, ψάχνει αυτόματα)">
+      <label class="chk-inline"><input type="checkbox" id="newFromMaps"> Από λίστα Maps</label>
+    </div>
+  </section>
+
+  <section class="toolbar" aria-label="Φίλτρα και ημέρες">
+    <div class="day-tabs" id="dayTabs"></div>
+    <div class="toolbar-row">
+      <div class="seg-group" id="catFilters">
+        <span class="seg-label">Τύπος:</span>
+        <button class="chip active" data-cat="all">Όλα</button>
+        <button class="chip" data-cat="sight">Αξιοθέατα</button>
+        <button class="chip" data-cat="food">Φαγητό</button>
+        <button class="chip" data-cat="drink">Καφές / Μπαρ</button>
+        <button class="chip" data-cat="books">Βιβλιοπωλεία</button>
+        <button class="chip" data-cat="trip">Εκδρομές</button>
+        <button class="chip" data-cat="transit">Μετακινήσεις</button>
+      </div>
+      <div class="seg-group">
+        <input type="text" id="searchInput" class="search-box" placeholder="Αναζήτηση μέρους...">
+        <label class="chk-inline"><input type="checkbox" id="onlyMaps"> Μόνο λίστα Maps</label>
+        <label class="chk-inline"><input type="checkbox" id="onlyNeedBook"> Θέλουν κράτηση</label>
+        <label class="chk-inline"><input type="checkbox" id="onlyRemaining"> Μόνο όσα μένουν</label>
+      </div>
+    </div>
+  </section>
+
+  <main class="days-stack" id="daysContainer"></main>
+
+  <section class="bottom-grid">
+    <div class="panel">
+      <h3>Κωδικοί Κρατήσεων &amp; Ελεύθερες Σημειώσεις</h3>
+      <p class="hint">Σημείωσε εδώ ώρες κρατήσεων εστιατορίων, κωδικούς εισιτηρίων (Torre dell'Orologio, Archiginnasio, Ferrari), κωδικό Wi-Fi ή ό,τι άλλο θέλετε πρόχειρο.</p>
+      <textarea id="freeNotes" rows="5" placeholder="π.χ. Cantina Bentivoglio: Δευ 28/12 στις 20:30 (4 άτομα)..."></textarea>
+    </div>
+    <div class="panel tools-panel">
+      <h3>Αποθήκευση &amp; Μεταφορά σε Κινητό</h3>
+      <p class="hint">Οι αλλαγές σώζονται αυτόματα στον browser. Πάτα «Λήψη ενημερωμένου HTML» για να το στείλεις στο κινητό ή στη Γιούλη (φορτώνει πάντα την πιο πρόσφατη έκδοση).</p>
+      <div class="tools-stack">
+        <button class="btn btn-sm" id="btnExportJson">Export JSON</button>
+        <button class="btn btn-sm" id="btnImportJson">Import JSON</button>
+        <input type="file" id="importFile" accept=".json" style="display:none">
+        <button class="btn btn-sm" id="btnUncheckAll">Αποεπιλογή όλων</button>
+        <button class="btn btn-sm btn-danger" id="btnReset">Επαναφορά αρχικού προγράμματος</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- Edit Modal -->
+<div class="modal-backdrop" id="editModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+    <h3 id="editModalTitle">Επεξεργασία στάσης</h3>
+    <div class="field-2">
+      <div class="field">
+        <label for="editDay">Ημέρα</label>
+        <select id="editDay"></select>
+      </div>
+      <div class="field">
+        <label for="editTime">Ώρα (π.χ. 14:30 ή κενό για ελεύθερη)</label>
+        <input type="text" id="editTime" class="time-inp" placeholder="14:30" maxlength="5">
+      </div>
+    </div>
+    <div class="field">
+      <label for="editTitle">Όνομα μέρους / δραστηριότητας</label>
+      <input type="text" id="editTitle">
+    </div>
+    <div class="field">
+      <label for="editDesc">Περιγραφή / τι να δείτε ή να δοκιμάσετε</label>
+      <textarea id="editDesc" rows="2"></textarea>
+    </div>
+    <div class="field">
+      <label for="editInfo">Διεύθυνση / ωράριο / απόσταση</label>
+      <input type="text" id="editInfo">
+    </div>
+    <div class="field-2">
+      <div class="field">
+        <label for="editCat">Κατηγορία</label>
+        <select id="editCat">
+          <option value="sight">Αξιοθέατο</option>
+          <option value="food">Φαγητό</option>
+          <option value="drink">Καφές / Μπαρ</option>
+          <option value="books">Βιβλιοπωλείο / Αγορές</option>
+          <option value="trip">Εκδρομή</option>
+          <option value="transit">Μετακίνηση</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="editBooking">Κατάσταση κράτησης</label>
+        <select id="editBooking">
+          <option value="walkin">Walk-in</option>
+          <option value="need">Θέλει κράτηση</option>
+          <option value="booked">Κλεισμένο</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="editMapUrl">Σύνδεσμος Google Maps (ή όνομα αναζήτησης)</label>
+      <input type="text" id="editMapUrl" placeholder="https://www.google.com/maps/...">
+    </div>
+    <div class="field">
+      <label class="chk-inline"><input type="checkbox" id="editFromMaps"> Σημείο από τη λίστα Google Maps</label>
+    </div>
+    <div class="modal-actions">
+      <button class="btn" id="btnCancelEdit">Άκυρο</button>
+      <button class="btn btn-primary" id="btnSaveEdit">Αποθήκευση</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script id="embedded-state" type="application/json">null</script>
+<script>
+(() => {
+  const STORAGE_KEY = 'bologna_itinerary_2026_v6';
+  const HOME_ADDR = '1 Piazza San Martino, 40126 Bologna, Italy';
+
+  const CAT_LABELS = {
+    sight: 'Αξιοθέατο',
+    food: 'Φαγητό',
+    drink: 'Καφές / Μπαρ',
+    books: 'Βιβλιοπωλείο / Αγορές',
+    trip: 'Εκδρομή',
+    transit: 'Μετακίνηση'
+  };
+
+  const BOOK_LABELS = {
+    need: 'Θέλει κράτηση',
+    booked: 'Κλεισμένο',
+    walkin: 'Walk-in'
+  };
+
+  const DEFAULT_STATE = {
+    briefingCollapsed: false,
+    days: [
+      { id: 'd1', badge: 'Κυρ 27/12', title: 'Άφιξη & Η Καρδιά της Μπολόνια', sub: 'Finestrella, Donatello, Piazza Maggiore, Cinema Modernissimo, Stoppani & Camera con Vista', collapsed: false },
+      { id: 'd2', badge: 'Δευ 28/12', title: 'San Luca, Αρχιτεκτονική UniBo, Archiginnasio & Live Jazz', sub: 'Zoo, Portico di San Luca, Σχολή Αρχιτεκτονικής, Teatro Anatomico, Libreria Nanni, Torre dell\'Orologio & Cantina Bentivoglio', collapsed: false },
+      { id: 'd3', badge: 'Τρι 29/12', title: 'Ραβέννα (Πρωί) → Φεράρα (Απόγευμα & Δείπνο)', sub: 'Κύριο πλάνο: Ψηφιδωτά UNESCO Ραβέννα, φωτισμένη Φεράρα & δείπνο (επιστροφή 30\'). Εναλλακτική ΙΙ (μόνο Ραβέννα) στα «Εφεδρικά».', collapsed: false },
+      { id: 'd4', badge: 'Τετ 30/12', title: 'Santo Stefano, Ατελιέ Giulia Sollai, Βιβλιοπωλεία & Σουβενίρ', sub: '7 Εκκλησίες, Via Irnerio 35, inuit & Modo Infoshop, βινύλιο Lucio Dalla, φρέσκα τορτελίνι & αποχαιρετιστήριο δείπνο', collapsed: false },
+      { id: 'd5', badge: 'Πεμ 31/12', title: 'Πρωινή Αναχώρηση για Αθήνα', sub: 'Check-out, μετάβαση BLQ & πτήση Aegean A3683 (09:45 → 12:50)', collapsed: false },
+      { id: 'ideas', badge: 'Εφεδρικά', title: 'Εναλλακτική ΙΙ (Τρίτη 29/12) & Λοιπές Εκδρομές / Ιδέες', sub: 'Εναλλακτική ΙΙ: μόνο Ραβέννα + επιστροφή Μπολόνια απόγευμα · επίσης Reggio Emilia, Μόντενα (Ferrari), Φλωρεντία & trattorias', collapsed: false }
+    ],
+    stops: [
+      // DAY 1 — Κυριακή 27/12
+      {
+        id: 's1', day: 'd1', time: '09:40', title: 'Άφιξη BLQ → Drop-off Αποσκευών (Via Nazario Sauro 25)',
+        desc: 'Προσγείωση A3682. Πάτε με ταξί (~15–20\', ~22–25 €) ΚΑΤΕΥΘΕΙΑΝ στη reception της Design Club Collection: Via Nazario Sauro 25 (από 10:00 π.μ., χτυπάτε κουδούνι «portiere» στην είσοδο — μόλις 5\' περπάτημα από το διαμέρισμά σας στο 1 Piazza San Martino!). Εναλλακτικά Marconi Express (Family Fare 25,60 €) + 12–14\' περπάτημα.',
+        info: 'Drop-off: Via Nazario Sauro 25 (κουδούνι «portiere», από 10:00) · Σπίτι: 1 Piazza San Martino',
+        cat: 'transit', booking: 'booked', fromMaps: false, done: false,
+        mapQuery: 'Via Nazario Sauro 25, 40121 Bologna, Italy'
+      },
+      {
+        id: 's2', day: 'd1', time: '11:15', title: 'Finestrella di Via Piella & Πρώτος καφές',
+        desc: 'Το διάσημο «μικρό παράθυρο» πάνω από το κρυφό κανάλι Canale delle Moline («Μικρή Βενετία» της Μπολόνια) — κυριολεκτικά 2 λεπτά από το διαμέρισμά σας. Ιδανική πρώτη στάση για καπουτσίνο και brioche.',
+        info: 'Via Piella 18 · 2\' με τα πόδια από το διαμέρισμα · Ανοιχτό 24/7',
+        cat: 'sight', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Finestrella di Via Piella, Bologna'
+      },
+      {
+        id: 's3', day: 'd1', time: '12:30', title: 'Ristorante Donatello (Μεσημεριανό)',
+        desc: 'Ιστορικό μπολονέζικο εστιατόριο από το 1903 — tortellini in brodo, tagliatelle al ragù, cotoletta alla bolognese. Την Κυριακή ανοίγει μόνο μεσημέρι (12:00–14:30), οπότε κουμπώνει τέλεια αμέσως μετά την άφιξη!',
+        info: 'Via Augusto Righi 8 · 2\' από το σπίτι · Κυρ 12:00–14:30 (Κλειστό Τρίτη)',
+        cat: 'food', booking: 'need', fromMaps: true, done: false,
+        mapQuery: 'Ristorante Donatello, Via Augusto Righi 8, Bologna'
+      },
+      {
+        id: 's4', day: 'd1', time: '14:45', title: 'Check-in, Σούπερ Μάρκετ (Conad City) & Ξεκούραση',
+        desc: 'Παραλαβή διαμερίσματος από τις 15:00 & σύντομο πέρασμα για νερά, γάλα, δημητριακά & πρωινό στο ψυγείο: Conad City (Via Oberdan 37, 1–2\' από το σπίτι, ανοιχτό και Κυριακή), Coop Minimarket (κάτω από το σπίτι) ή Pam Local (Via Irnerio 24, έως 22:00).',
+        info: '1 Piazza San Martino & Conad City (Via Guglielmo Oberdan 37)',
+        cat: 'transit', booking: 'booked', fromMaps: false, done: false,
+        mapQuery: 'Conad City, Via Guglielmo Oberdan 37, Bologna'
+      },
+      {
+        id: 's5', day: 'd1', time: '15:45', title: 'Piazza Maggiore, Fontana del Nettuno & Basilica di San Petronio',
+        desc: 'Η εντυπωσιακή καρδιά της πόλης στολισμένη για τις γιορτές. Μπείτε στη Βασιλική του San Petronio (δωρεάν είσοδος, ημιτελής πρόσοψη, τεράστιος ηλιακός μεσημβρινός στο δάπεδο) και δείτε το Άγαλμα του Ποσειδώνα.',
+        info: 'Piazza Maggiore · 7\' με τα πόδια · San Petronio: έως 18:00',
+        cat: 'sight', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Piazza Maggiore, Bologna'
+      },
+      {
+        id: 's6', day: 'd1', time: '16:30', title: 'Cinema Modernissimo & Galleria Modernissimo (Cineteca)',
+        desc: 'Ο υπόγειος ιστορικός art-nouveau κινηματογράφος του 1915 κάτω από την Piazza Re Enzo — ανακαινισμένος από τη Cineteca di Bologna! Τον Δεκέμβριο 2026 φιλοξενεί την έκθεση «Viva Varda!» (έως 10/1) & φωτογραφίες του Giacomo Puccini. Ανοιχτό Κυριακή 10:00–20:00 (κλειστό Τρίτη).',
+        info: 'Piazza Re Enzo 1 (είσοδος από γυάλινο περίπτερο) · 6\' από το σπίτι · Κυρ 10:00–20:00',
+        cat: 'sight', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Cinema Modernissimo, Piazza Re Enzo, Bologna'
+      },
+      {
+        id: 's7', day: 'd1', time: '17:20', title: 'Libreria Giannino Stoppani (Palazzo Re Enzo)',
+        desc: 'Ακριβώς δίπλα στο Cinema Modernissimo: ένα από τα πιο αγαπημένα εικονογραφημένα / παιδικά & νεανικά βιβλιοπωλεία της Ιταλίας. Ανοιχτό και την Κυριακή το απόγευμα!',
+        info: 'Via Rizzoli 1/F · 6\' από το σπίτι · Κυρ 10:00–13:00 & 15:30–19:30',
+        cat: 'books', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Libreria Giannino Stoppani, Bologna'
+      },
+      {
+        id: 's8', day: 'd1', time: '18:00', title: 'Quadrilatero, Mercato di Mezzo & Gelato (Cremeria Cavour)',
+        desc: 'Βόλτα στα μεσαιωνικά σοκάκια με τα ντελικατέσεν (Via Pescherie Vecchie, Via Clavature, Mercato di Mezzo) και κορυφαίο παγωτό στην Cremeria Cavour (ανοιχτή έως 22:00).',
+        info: 'Quadrilatero & Piazza Cavour 1/D · 8–10\' από το σπίτι',
+        cat: 'food', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Cremeria Cavour, Bologna'
+      },
+      {
+        id: 's9', day: 'd1', time: '19:30', title: 'Aperitivo στο Camera con Vista & Χαλαρό Δείπνο (Osteria dell\'Orsa)',
+        desc: 'Πρώτο βραδινό aperitivo στο ατμοσφαιρικό Camera con Vista πάνω στην Piazza Santo Stefano (ανοιχτό 7/7) και μετά εύκολο, αυθεντικό δείπνο χωρίς κράτηση στην Osteria dell\'Orsa (2\' από το σπίτι — τέλειο μετά από πρωινή πτήση).',
+        info: 'Via Santo Stefano 14/2a & Via Mentana 1 (2\' από το σπίτι)',
+        cat: 'drink', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Camera con Vista, Via Santo Stefano, Bologna'
+      },
+
+      // DAY 2 — Δευτέρα 28/12
+      {
+        id: 's10', day: 'd2', time: '09:45', title: 'Πρωινό / Brunch στο Zoo (Strada Maggiore)',
+        desc: 'Δημιουργικό café, brunch, γλυκά και μικρό design/illustrated βιβλιοπωλείο — τέλειο για όλη την οικογένεια! (Κλειστό Τρίτη, οπότε Δευτέρα είναι ιδανική μέρα.)',
+        info: 'Strada Maggiore 50/A · 10\' με τα πόδια · Δευ 10:00–19:00',
+        cat: 'drink', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Zoo, Strada Maggiore 50/A, Bologna'
+      },
+      {
+        id: 's11', day: 'd2', time: '11:00', title: 'Sanctuary of the Madonna of San Luca (San Luca Express)',
+        desc: 'Ανάβαση με το τουριστικό τρενάκι San Luca Express από Piazza Galvani (15 €/άτομο με επιστροφή) κατά μήκος του Portico di San Luca (666 καμάρες, UNESCO, το μεγαλύτερο στον κόσμο). Αν έχει ωραίο καιρό, κατεβείτε περπατώντας μέχρι το Arco del Meloncello & Porta Saragozza!',
+        info: 'Via di San Luca 36 · Αναχώρηση San Luca Express από Piazza Galvani κάθε ~45–60\'',
+        cat: 'sight', booking: 'need', fromMaps: true, done: false,
+        mapQuery: 'Sanctuary of the Madonna of San Luca, Via di San Luca, 36, Bologna'
+      },
+      {
+        id: 's11b', day: 'd2', time: '12:45', title: 'Σχολή Αρχιτεκτονικής & Μηχανικών UniBo',
+        desc: 'Έδρα του Dipartimento di Architettura & του 5ετούς Ingegneria Edile – Architettura (Αρχιτεκτονική Μηχανική). Εμβληματικό κτήριο ιταλικού ορθολογισμού του Giuseppe Vaccaro (1935), πάνω στον δρόμο από το San Luca δίπλα στην Porta Saragozza (20\' περπάτημα από το σπίτι). Λόγω εορτών το εσωτερικό μπορεί να είναι κλειστό, αλλά η επίσκεψη στο κτήριο & τη γειτονιά αξίζει πολύ.\n(Σημείωση: το καθαρό 5ετές πτυχίο Architettura «Aldo Rossi» του UniBo γίνεται στο Campus di Cesena, Via dell\'Università 50 — σχεδιασμένο από τον Vittorio Gregotti, ~50\' με τρένο.)',
+        info: 'Viale del Risorgimento 2, 40136 Bologna (δίπλα σε Porta Saragozza)',
+        cat: 'sight', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Viale del Risorgimento 2, 40136 Bologna, Italy'
+      },
+      {
+        id: 's12', day: 'd2', time: '13:30', title: 'Μεσημεριανό: Mercato delle Erbe ή Sfoglia Rina',
+        desc: 'Επιλογή Α: Mercato delle Erbe (σκεπαστή αγορά με εξαιρετικά pasta/street-food spots, ανοιχτή Δευτέρα — κλειστή Κυριακή). Επιλογή Β: Sfoglia Rina (Via Castiglione 5/b) για φρέσκα χειροποίητα ζυμαρικά.',
+        info: 'Via Ugo Bassi 25 (8\') ή Via Castiglione 5/b (9\')',
+        cat: 'food', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Mercato delle Erbe, Bologna'
+      },
+      {
+        id: 's13', day: 'd2', time: '14:45', title: 'Palazzo dell\'Archiginnasio & Teatro Anatomico',
+        desc: 'Το ιστορικό κτήριο του Πανεπιστημίου με την εντυπωσιακή ξύλινη αίθουσα ανατομίας (Teatro Anatomico) — λατρεύεται από 12 & 15 ετών! Κλείστε εισιτήρια online.',
+        info: 'Piazza Galvani 1 · Teatro Anatomico 10:00–18:00',
+        cat: 'sight', booking: 'need', fromMaps: false, done: false,
+        mapQuery: 'Palazzo dell\'Archiginnasio, Bologna'
+      },
+      {
+        id: 's14', day: 'd2', time: '15:30', title: 'Libreria Nanni (Ιστορικό Βιβλιοπωλείο υπό τη στοά)',
+        desc: 'Ακριβώς έξω από το Archiginnasio: το θρυλικό παλαιό βιβλιοπωλείο με τους υπαίθριους πάγκους παλαιών βιβλίων και χαρακτικών κάτω από τις καμάρες (κλειστό Κυριακή, ανοιχτό Δευ–Σαβ).',
+        info: 'Via de\' Musei 8 · 8\' από το σπίτι · Δευ–Σαβ 09:30–19:30',
+        cat: 'books', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Libreria Nanni, Via de Musei 8, Bologna'
+      },
+      {
+        id: 's15', day: 'd2', time: '16:00', title: 'Torre dell\'Orologio (Ηλιοβασίλεμα πάνω από τις κόκκινες στέγες)',
+        desc: 'Επειδή οι Δύο Πύργοι (Asinelli & Garisenda) είναι κλειστοί για ανάβαση λόγω έργων, ο Πύργος του Ρολογιού (Palazzo d\'Accursio) δίνει την καλύτερη 360° θέα στην Piazza Maggiore. Κλείστε slot 15:40 ή 16:00 για το φως του ηλιοβασιλέματος (~16:40).',
+        info: 'Piazza Maggiore 6 · 10 € (7 € μειωμένο) · Υποχρεωτική προκράτηση ώρας',
+        cat: 'sight', booking: 'need', fromMaps: false, done: false,
+        mapQuery: 'Torre dell\'Orologio, Piazza Maggiore, Bologna'
+      },
+      {
+        id: 's16', day: 'd2', time: '18:30', title: 'Aperitivo στο Bar Volare',
+        desc: 'Εμβληματικό ρετρό μπαρ δεκαετίας \'60 (ανοιχτό καθημερινά από 18:00) κοντά στο Mercato delle Erbe — υπέροχη ατμόσφαιρα για aperitivo πριν το δείπνο.',
+        info: 'Via Belvedere 10/A · 9\' από το σπίτι · Καθημερινά 18:00–02:00',
+        cat: 'drink', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Bar Volare, Via Belvedere 10/A, Bologna'
+      },
+      {
+        id: 's17', day: 'd2', time: '20:30', title: 'Δείπνο με Live Jazz στην Cantina Bentivoglio',
+        desc: 'Το highlight της βραδιάς από τη λίστα σου: θολωτό κελάρι του 16ου αιώνα, ζωντανή jazz μουσική κάθε βράδυ και αυθεντική μπολονέζικη κουζίνα — μόλις 3 λεπτά με τα πόδια από το διαμέρισμα!',
+        info: 'Via Mascarella 4/B · 3\' από το σπίτι · Από 20:00 (Κλείσε τραπέζι νωρίς!)',
+        cat: 'food', booking: 'need', fromMaps: true, done: false,
+        mapQuery: 'Cantina Bentivoglio, Bologna'
+      },
+
+      // DAY 3 — Τρίτη 29/12 (Κύριο πλάνο: Ραβέννα πρωί → Φεράρα απόγευμα & δείπνο)
+      {
+        id: 's17b', day: 'd3', time: '08:00', title: 'Πρωινό take-away από Forno Brisa (πάνω στον δρόμο για τον σταθμό)',
+        desc: 'Περνάτε κυριολεκτικά από μπροστά πηγαίνοντας προς Bologna Centrale! Ανοιχτό από 07:30 για φρέσκα brioches, cinnamon rolls, γεμιστές focaccia & καφέ για το τρένο.',
+        info: 'Via Galliera 34/d · 5\' από το σπίτι · Καθημερινά από 07:30',
+        cat: 'drink', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Forno Brisa, Via Galliera 34/d, Bologna'
+      },
+      {
+        id: 's18', day: 'd3', time: '08:30', title: 'Τρένο Bologna Centrale → Ραβέννα (~1ω10\')',
+        desc: 'Απευθείας περιφερειακό τρένο (~08:06 ή ~09:06 από Bologna Centrale). Η Τρίτη είναι ιδανική μέρα εκδρομής (στην Μπολόνια κλείνουν Donatello, Zoo & Cinema Modernissimo). Αν κουραστείτε, υπάρχει έτοιμη η Εναλλακτική ΙΙ (μόνο Ραβέννα & επιστροφή Μπολόνια απόγευμα) στην καρτέλα «Εφεδρικά».',
+        info: 'Bologna Centrale → Ravenna · ~1ω05\'–1ω15\' · Trenitalia app / γκισέ',
+        cat: 'transit', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Stazione di Bologna Centrale'
+      },
+      {
+        id: 's19', day: 'd3', time: '10:00', title: 'Ραβέννα: Ψηφιδωτά UNESCO, Τάφος Δάντη & Stampe a Ruggine',
+        desc: 'Μοναδική στον κόσμο για τα βυζαντινά ψηφιδωτά: Basilica di San Vitale, Mausoleo di Galla Placidia (θέλει online slot!), Sant\'Apollinare Nuovo & Βαπτιστήριο Νέωνος (ανοιχτά 10:00–17:00). Γρήγορο μεσημεριανό με piadina romagnola & ευκαιρία για αυθεντικό τραπεζομάντιλο «a ruggine» της Ρομάνια.',
+        info: 'Ravenna · Μνημεία UNESCO 10:00–17:00 (τελ. είσοδος 16:30) · Online pass ravennamosaici.it',
+        cat: 'trip', booking: 'need', fromMaps: true, done: false,
+        mapQuery: 'Basilica di San Vitale, Ravenna, Italy'
+      },
+      {
+        id: 's20', day: 'd3', time: '14:00', title: 'Απευθείας τρένο Ραβέννα → Φεράρα (~1ω10\')',
+        desc: 'Απευθείας περιφερειακό τρένο Trenitalia/TPER από τον σταθμό της Ραβέννας προς Φεράρα (~14–15 δρομολόγια τη μέρα). Άφιξη γύρω στις 15:10 — 15\' περπάτημα ή 5\' ταξί μέχρι το ιστορικό κέντρο.',
+        info: 'Ravenna → Ferrara · ~1ω10\' απευθείας',
+        cat: 'transit', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Stazione di Ferrara, Italy'
+      },
+      {
+        id: 's20b', day: 'd3', time: '15:15', title: 'Φεράρα: Φωταγωγημένο Castello Estense, Duomo & Via delle Volte',
+        desc: 'Αναγεννησιακή πόλη UNESCO, μαγική στο σούρουπο και φωτισμένη: το Castello Estense πάνω στο νερό της τάφρου (εξωτερικά — το εσωτερικό είναι κλειστό Τρίτη), Piazza Trento e Trieste, Καθεδρικός, μεσαιωνική Via delle Volte & ζεστή σοκολάτα / aperitivo.',
+        info: 'Castello Estense & Ιστορικό Κέντρο Ferrara · 15\' από τον σταθμό',
+        cat: 'trip', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Castello Estense, Ferrara, Italy'
+      },
+      {
+        id: 's21', day: 'd3', time: '19:30', title: 'Δείπνο στη Φεράρα (Trattoria da Noemi ή Osteria I Quattro Angeli)',
+        desc: 'Αυθεντική φεραρέζικη κουζίνα (cappellacci di zucca με βούτυρο & φασκόμηλο, pasticcio di maccheroni). Ανοιχτά Τρίτη βράδυ (απαραίτητη κράτηση!):\n• Trattoria da Noemi (Via Ragno 31, 19:30–22:30, Michelin Bib Gourmand)\n• Osteria I Quattro Angeli (Largo Castello, 19:00–23:00, μπροστά στο κάστρο)\n• Hostaria Savonarola (Piazza Savonarola, 19:00–24:00)\n(Προσοχή: Al Brindisi & Cusina e Butega είναι κλειστά Τρίτη.)',
+        info: 'Via Ragno 31 / Largo Castello, Ferrara · Θέλει κράτηση',
+        cat: 'food', booking: 'need', fromMaps: false, done: false,
+        mapQuery: 'Trattoria da Noemi, Via Ragno 31, Ferrara, Italy'
+      },
+      {
+        id: 's21b', day: 'd3', time: '21:30', title: 'Βραδινό τρένο Φεράρα → Bologna Centrale (30\')',
+        desc: 'Γρήγορη επιστροφή μόλις 30 λεπτά! Τελευταίο απευθείας τρένο γύρω στις 23:23 (έλεγχος live στο Trenitalia app). Πίσω στο διαμέρισμα γύρω στις 22:15–22:45.',
+        info: 'Ferrara → Bologna Centrale · 30\' · Τελευταίο τρένο ~23:23',
+        cat: 'transit', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Stazione di Ferrara, Italy'
+      },
+
+      // DAY 4 — Τετάρτη 30/12
+      {
+        id: 's21c', day: 'd4', time: '09:00', title: 'Πρωινό / Brunch για τα παιδιά στο Papparè (Δύο Πύργοι)',
+        desc: 'Η καλύτερη επιλογή της γειτονιάς για πλήρες πρωινό/brunch: pancakes, αυγά, avocado toast, κρουασάν, κέικ & smoothies (εναλλακτικά Pasticceria Impero στη Via Caprarie 4/e ή Caffè Terzi στη Via Oberdan 10/d για specialty καφέ).',
+        info: 'Via de\' Giudei 2/d · 3–4\' από το σπίτι · Δευ–Σαβ 08:00–19:00',
+        cat: 'drink', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Pappare, Via de Giudei 2/d, Bologna'
+      },
+      {
+        id: 's22', day: 'd4', time: '10:00', title: 'Piazza Santo Stefano & Basilica di Santo Stefano (7 Εκκλησίες)',
+        desc: 'Σημείωσή σου: «Περίπατος και παζάρι αντικών — το άρθρο αναφέρει τη 2η Κυριακή κάθε μήνα.» (Η 27/12 είναι 4η Κυριακή, αλλά η πλατεία είναι μαγική!) Μπείτε στο συγκρότημα των «Επτά Εκκλησιών» (ανοιχτό Τρι–Κυρ 09:30–12:30 & 14:30–19:00, δωρεάν).',
+        info: 'Piazza Santo Stefano · 8\' από το σπίτι · 7 Εκκλησίες πρωί 09:30–12:30',
+        cat: 'sight', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Piazza Santo Stefano, Bologna'
+      },
+      {
+        id: 's23', day: 'd4', time: '11:30', title: 'Πανεπιστημιούπολη (Via Zamboni) & inuit Bookshop',
+        desc: 'Βόλτα στη Via Zamboni — το παλαιότερο πανεπιστήμιο του δυτικού κόσμου (1088) — με στάση στο ανεξάρτητο inuit Bookshop (comics, risograph prints, art books — ιδανικό και για τα παιδιά!). Προαιρετικά: Palazzo Pepoli (Museo della Storia di Bologna, ανοιχτό Τετάρτη 10:00–19:00).',
+        info: 'Via Petroni 13/A · 6\' από το σπίτι · Δευ–Παρ ~09:00–17:00',
+        cat: 'books', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'inuit Bookshop, Via Petroni 13/A, Bologna'
+      },
+      {
+        id: 's24', day: 'd4', time: '12:30', title: 'La Casetta dell\'Artista — Giulia Sollai (Via Irnerio 35)',
+        desc: 'Σημείωσή σου: «Ατελιέ/B&B της ζωγράφου Giulia Sollai — επίσκεψη κατόπιν συνεννόησης.» Κυριολεκτικά 5 λεπτά με τα πόδια από το διαμέρισμά σας! Επικοινωνήστε νωρίτερα αν θέλετε να περάσετε από το ατελιέ της (culturabologna.it / Instagram Giulia Sollai).',
+        info: 'Via Irnerio 35, 40126 Bologna · 5\' από το σπίτι · Κατόπιν συνεννόησης',
+        cat: 'sight', booking: 'need', fromMaps: true, done: false,
+        mapQuery: 'Via Irnerio, 35, 40126 Bologna BO, Italy'
+      },
+      {
+        id: 's25', day: 'd4', time: '13:45', title: 'Μεσημεριανό στο Quadrilatero (Tamburini / Simoni)',
+        desc: 'Ιστορικό ντελικατέσεν/self-service (Tamburini, από το 1932) για tagliere με μορταδέλα, παρμεζάνα & lasagne alla bolognese, ή καθιστό μεσημεριανό σε trattoria.',
+        info: 'Via Caprarie 1 (Tamburini) · 7\' από το σπίτι',
+        cat: 'food', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Tamburini, Via Caprarie 1, Bologna'
+      },
+      {
+        id: 's26', day: 'd4', time: '15:15', title: 'Le Due Torri & Σουβενίρ (Βινύλιο Lucio Dalla & a ruggine)',
+        desc: 'Εξωτερική στάση στους κεκλιμένους πύργους Garisenda & Asinelli (κλειστοί για ανάβαση) και σουβενίρ της λίστας Giulia Sollai:\n• Βινύλιο Lucio Dalla — SEMM Music Store (Via Oberdan 24/F, 3\' από το σπίτι!) ή Disco d\'Oro (Via Galliera 23) + πέρασμα από Casa di Lucio Dalla (Via d\'Azeglio 15).\n• Τραπεζομάντιλο a ruggine (αν δεν βρέθηκε Ραβέννα, ρωτήστε σε καταστήματα λινών/χειροτεχνίας γύρω από Via Clavature / Via d\'Azeglio).',
+        info: 'Via Oberdan 24/F · Piazza di Porta Ravegnana',
+        cat: 'books', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'SEMM Music Store, Via Guglielmo Oberdan 24/F, Bologna'
+      },
+      {
+        id: 's26a', day: 'd4', time: '16:30', title: 'Αγορά Τυριών & Αλλαντικών — «Sottovuoto, per favore» (για Αθήνα)',
+        desc: 'Μόλις ανοίγουν απόγευμα (16:30), οι 4 κορυφαίες salumerie για Parmigiano Reggiano (24/30/36 μηνών), Mortadella, Salame Rosa, Culatello, τυρί Re Nero & φρέσκα τορτελίνι σε vacuum (sottovuoto):\n1) La Salumeria di Bruno e Franco (Via Guglielmo Oberdan 16 — 2\' από το σπίτι! Αγαπημένο των ντόπιων, 08:30–13:30 & 16:30–19:30).\n2) Salumeria Simoni (Via Drapperie 5/2a, Quadrilatero — από το 1960, 08:00–13:30 & 16:30–19:00).\n3) Tamburini (Via Caprarie 1 — συνεχές ωράριο 09:00–20:00).\n4) La Baita – Vecchia Malga (Via Pescherie Vecchie 3/A — τυριά & Re Nero, 09:00–23:00).\nSOS πτήσης: σκληρά τυριά/αλλαντικά & υποχρεωτικά μαλακά τυριά / τρούφα / βαλσάμικο (>100 ml) στη βαλίτσα των 23 kg!',
+        info: 'Via Guglielmo Oberdan 16 (2\' από σπίτι) & Quadrilatero (6–7\')',
+        cat: 'food', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'La Salumeria di Bruno e Franco, Via Guglielmo Oberdan 16, Bologna'
+      },
+      {
+        id: 's26b', day: 'd4', time: '17:45', title: 'Modo Infoshop & Gelato (Cremeria Santo Stefano)',
+        desc: 'Πέρασμα από το ξεχωριστό ανεξάρτητο βιβλιοπωλείο/δισκάδικο Modo Infoshop στη Via Mascarella (4\' από το σπίτι, ανοιχτό Τρι–Σαβ έως 21:00!) και ένα τελευταίο κορυφαίο παγωτό στην Cremeria Santo Stefano (ανοιχτή έως 22:30).',
+        info: 'Via Mascarella 24/B (4\') & Via Santo Stefano 70/C',
+        cat: 'books', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Modo Infoshop, Via Mascarella 24/B, Bologna'
+      },
+      {
+        id: 's27', day: 'd4', time: '20:00', title: 'Αποχαιρετιστήριο Δείπνο (Trattoria Serghei ή Ristorante Donatello)',
+        desc: 'Η θρυλική μικρή Trattoria Serghei (Via Piella 12 — 2\' από το σπίτι, απαραίτητη κράτηση!) ή επιστροφή στο Donatello (2\' από το σπίτι) αν δεν πήγατε την Κυριακή. Μετά πακετάρισμα & ζύγισμα βαλίτσας (≤23 kg).',
+        info: 'Via Piella 12 / Via Augusto Righi 8 · 2\' από το σπίτι',
+        cat: 'food', booking: 'need', fromMaps: false, done: false,
+        mapQuery: 'Trattoria Serghei, Via Piella 12, Bologna'
+      },
+
+      // DAY 5 — Πέμπτη 31/12
+      {
+        id: 's28', day: 'd5', time: '07:00', title: 'Check-out από San Martino Luxury Apartments',
+        desc: 'Τελικός έλεγχος ταυτοτήτων/διαβατηρίων, φορτιστών, σουβενίρ & βαλίτσας (1×23 kg + 4 χειραποσκευές). Check-out έως 10:00 — αναχώρηση 07:15.',
+        info: '1 Piazza San Martino, 40126 Bologna',
+        cat: 'transit', booking: 'booked', fromMaps: false, done: false,
+        mapQuery: '1 Piazza San Martino, 40126 Bologna, Italy'
+      },
+      {
+        id: 's29', day: 'd5', time: '07:15', title: 'Μετάβαση στο Αεροδρόμιο (BLQ) — Ταξί ή Marconi Express',
+        desc: 'Προκράτηση ταξί από το προηγούμενο βράδυ (COTABO +39 051 372727 ή itTaxi / FreeNow — ~15–20\') για άνετη άφιξη στις 07:40 στο BLQ, ή Marconi Express (ξεκινά 05:40, Family Fare 25,60 €).',
+        info: 'Aeroporto Guglielmo Marconi di Bologna (BLQ)',
+        cat: 'transit', booking: 'need', fromMaps: false, done: false,
+        mapQuery: 'Bologna Guglielmo Marconi Airport'
+      },
+      {
+        id: 's30', day: 'd5', time: '09:45', title: 'Πτήση Aegean A3683 (BLQ → ATH)',
+        desc: 'Αναχώρηση 09:45, άφιξη Αθήνα 12:50 τοπική. 1 παραδοτέα αποσκευή 23 kg + 4 χειραποσκευές. Καλή Πρωτοχρονιά στην Ελλάδα!',
+        info: 'Aegean A3683 · BLQ 09:45 → ATH 12:50',
+        cat: 'transit', booking: 'booked', fromMaps: false, done: false,
+        mapQuery: 'Bologna Guglielmo Marconi Airport'
+      },
+
+      // IDEAS / BACKUPS (Alternative II for Tue 29/12 + Reggio Emilia & other day trips)
+      {
+        id: 's31', day: 'ideas', time: '', title: 'Εναλλακτική ΙΙ (Τρίτη 29/12): Μόνο Ραβέννα & Επιστροφή Μπολόνια απόγευμα',
+        desc: 'Το πιο χαλαρό πρόγραμμα της Τρίτης (χωρίς Φεράρα):\n• 09:00 Τρένο Μπολόνια → Ραβέννα (1ω10\') και άνετη περιήγηση στα ψηφιδωτά UNESCO + καθιστό μεσημεριανό στη Ραβέννα.\n• ~16:15 Επιστροφή απευθείας Μπολόνια (άφιξη ~17:30).\n• 17:45 Modo Infoshop (Via Mascarella 24/B, ανοιχτό έως 21:00).\n• 19:00 Gelato στην Cremeria Santo Stefano & δείπνο Μπολόνια (Trattoria da Me, Trattoria di Via Serra ή Sfoglia Rina).',
+        info: 'Χωρίς βιασύνη · Επιστροφή Μπολόνια απόγευμα (~17:30)',
+        cat: 'trip', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Ravenna, Italy'
+      },
+      {
+        id: 's32', day: 'ideas', time: '', title: 'Εκδρομή από τη λίστα σου: Reggio Emilia (45\' τρένο)',
+        desc: 'Ήσυχη, αυθεντική πόλη της Emilia (πόλη της ιταλικής σημαίας — Sala del Tricolore, Piazza Prampolini, Musei Civici di Reggio Emilia και κορυφαίο παρμιτζιάνο/ερμπατσόνε). Συνδυάζεται εύκολα και με Μόντενα!',
+        info: 'Bologna Centrale → Reggio Emilia · 40–45\' τρένο',
+        cat: 'trip', booking: 'walkin', fromMaps: true, done: false,
+        mapQuery: 'Reggio Emilia, Italy'
+      },
+      {
+        id: 's33', day: 'ideas', time: '', title: 'Εκδρομή: Μόντενα & Museo Enzo Ferrari (25\' τρένο)',
+        desc: 'Εξαιρετική επιλογή για τα παιδιά (12 & 15 ετών): 25\' με τρένο από Bologna Centrale, το Museo Enzo Ferrari είναι 8\' με τα πόδια από το σταθμό (ανοιχτό 09:30–18:00), συν Piazza Grande (UNESCO) & Mercato Storico Albinelli.',
+        info: 'Via Paolo Ferrari 85, Modena · 25\' τρένο (~4,70 €)',
+        cat: 'trip', booking: 'need', fromMaps: false, done: false,
+        mapQuery: 'Museo Enzo Ferrari, Modena'
+      },
+      {
+        id: 's34', day: 'ideas', time: '', title: 'Εκδρομή: Φλωρεντία (37\' Frecciarossa / Italo)',
+        desc: 'Κέντρο-κέντρο σε 37 λεπτά με γρήγορο τρένο! Θέλει έγκαιρη κράτηση εισιτηρίων τρένου & μουσείων (Uffizi / Accademia).',
+        info: 'Bologna Centrale → Firenze S.M.N. · 37\' high-speed',
+        cat: 'trip', booking: 'need', fromMaps: false, done: false,
+        mapQuery: 'Piazza del Duomo, Firenze'
+      },
+      {
+        id: 's35', day: 'ideas', time: '', title: 'Εκδρομή: Αρέτσο (Città del Natale — Προσοχή 27/12!)',
+        desc: 'Από το άρθρο που έστειλε η Γιούλη: οι φωτισμοί & το Brick House διαρκούν έως 6/1, ΟΜΩΣ το διάσημο Τιρολέζικο Χωριό (Villaggio Tirolese) κλείνει στις 27/12! Απόσταση ~1ω45\'–2ω με τρένο/αυτοκίνητο.',
+        info: 'Piazza Grande, Arezzo · ~2 ώρες από Μπολόνια',
+        cat: 'trip', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Piazza Grande, Arezzo'
+      },
+      {
+        id: 's36', day: 'ideas', time: '', title: 'Εφεδρικές Trattorias, Wine Bars & Museo Ducati',
+        desc: '• Trattoria di Via Serra (κορυφαία, θέλει κράτηση μέρες πριν)\n• Trattoria da Me (κλασική μπολονέζικη)\n• Osteria del Sole (από το 1465 — φέρνεις φαγητό από Quadrilatero & παίρνεις μόνο κρασί!)\n• Museo Ducati (Borgo Panigale, 20\' με ταξί, με προκράτηση)',
+        info: 'Ιστορικό κέντρο Μπολόνια',
+        cat: 'food', booking: 'need', fromMaps: false, done: false,
+        mapQuery: 'Osteria del Sole, Vicolo Ranocchi, Bologna'
+      },
+      {
+        id: 's37', day: 'ideas', time: '', title: 'Πρωινά & Brunch κοντά στο διαμέρισμα (1–6\' από San Martino)',
+        desc: '• Papparè (Via de\' Giudei 2/d, 3–4\') — pancakes, αυγά, brunch (Δευ–Σαβ 08:00–19:00, Κυρ 09:00–19:00)\n• Forno Brisa (Via Galliera 34/d, 5\') — brioches, cinnamon rolls, focaccia, pizza al taglio (από 07:30)\n• Pasticceria Impero (Via Caprarie 4/e, 6\') — κλασικά cornetti, γλυκά & χυμοί (07:30–21:00)\n• Caffè Terzi (Via Oberdan 10/d, 2\') — κορυφαίος specialty καφές & μπισκότα (08:00–18:00)',
+        info: 'Όλα 2–6\' με τα πόδια από 1 Piazza San Martino',
+        cat: 'drink', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Caffe Terzi, Via Guglielmo Oberdan 10/d, Bologna'
+      },
+      {
+        id: 's38', day: 'ideas', time: '', title: 'Σούπερ Μάρκετ δίπλα στο σπίτι (ανοιχτά και Κυριακή 27/12)',
+        desc: '• Conad City (Via Guglielmo Oberdan 37 — 1–2\' από το σπίτι, συνήθως Κυρ 09:00–20:00/21:00)\n• Coop Minimarket (Πλατεία San Martino / Via Oberdan — κάτω από το σπίτι, Κυρ ~09:30–19:30)\n• Pam Local (Via Irnerio 24 — 4\' περπάτημα, ανοιχτό έως αργά 09:00–22:00 και Κυριακή!)\n• Tuday Conad (Via dell\'Indipendenza 11 — 5\' περπάτημα, μεγάλο & κεντρικό)',
+        info: '1–5\' με τα πόδια από 1 Piazza San Martino',
+        cat: 'food', booking: 'walkin', fromMaps: false, done: false,
+        mapQuery: 'Pam Local, Via Irnerio 24, Bologna'
+      }
+    ],
+    notes: 'Διαμέρισμα: San Martino Luxury Apartments (1 Piazza San Martino) · Τηλ. +39 051 1961 4423\nDrop-off αποσκευών (27/12 από 10:00): Via Nazario Sauro 25 (κουδούνι «portiere»)\nΠτήσεις Aegean: A3682 (27/12 08:25→09:40) & A3683 (31/12 09:45→12:50)\nΣουβενίρ Giulia Sollai: βινύλιο Lucio Dalla, τραπεζομάντιλο a ruggine, φρέσκα τορτελίνι.',
+    updatedAt: 0
+  };
+
+  let state = loadState();
+  let filters = { day: 'all', cat: 'all', search: '', onlyMaps: false, onlyNeedBook: false, onlyRemaining: false };
+  let editingId = null;
+
+  function loadState() {
+    let localData = null;
+    let embeddedData = null;
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        const p = JSON.parse(saved);
+        if (p && Array.isArray(p.days) && Array.isArray(p.stops)) localData = p;
+      }
+    } catch (_) {}
+    try {
+      const emb = document.getElementById('embedded-state');
+      if (emb && emb.textContent && emb.textContent.trim() !== 'null') {
+        const p = JSON.parse(emb.textContent);
+        if (p && Array.isArray(p.days) && Array.isArray(p.stops)) embeddedData = p;
+      }
+    } catch (_) {}
+    if (embeddedData && localData) {
+      const pick = (embeddedData.updatedAt || 0) > (localData.updatedAt || 0) ? embeddedData : localData;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(pick)); } catch (_) {}
+      return pick;
+    }
+    if (localData) return localData;
+    if (embeddedData) {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(embeddedData)); } catch (_) {}
+      return embeddedData;
+    }
+    return JSON.parse(JSON.stringify(DEFAULT_STATE));
+  }
+
+  function saveState() {
+    state.updatedAt = Date.now();
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+  }
+
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => el.classList.remove('show'), 2500);
+  }
+
+  function uid() {
+    return 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  }
+
+  function escHtml(s) {
+    return String(s || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function getMapUrl(stop) {
+    const q = (stop.mapQuery || stop.title || '').trim();
+    if (/^https?:\/\//i.test(q)) return q;
+    const hasCity = /(Bologna|Modena|Ferrara|Firenze|Arezzo|Ravenna|Reggio Emilia|Italy)/i.test(q);
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(hasCity ? q : q + ', Bologna, Italy');
+  }
+
+  function getDirUrl(stop) {
+    const q = (stop.mapQuery || stop.title || '').trim();
+    const hasCity = /(Bologna|Modena|Ferrara|Firenze|Arezzo|Ravenna|Reggio Emilia|Italy)/i.test(q);
+    const dest = /^https?:\/\//i.test(q) ? (stop.title + ', Bologna, Italy') : (hasCity ? q : q + ', Bologna, Italy');
+    const mode = stop.cat === 'trip' ? 'transit' : 'walking';
+    return 'https://www.google.com/maps/dir/?api=1&origin=' + encodeURIComponent(HOME_ADDR) + '&destination=' + encodeURIComponent(dest) + '&travelmode=' + mode;
+  }
+
+  function populateDaySelects() {
+    const sels = [document.getElementById('newDay'), document.getElementById('editDay')];
+    sels.forEach(sel => {
+      const cur = sel.value;
+      sel.innerHTML = '';
+      state.days.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d.id;
+        opt.textContent = `${d.badge} — ${d.title}`;
+        sel.appendChild(opt);
+      });
+      if (cur && state.days.some(d => d.id === cur)) sel.value = cur;
+    });
+  }
+
+  function renderDayTabs() {
+    const wrap = document.getElementById('dayTabs');
+    wrap.innerHTML = '';
+    const allBtn = document.createElement('button');
+    allBtn.className = 'day-tab' + (filters.day === 'all' ? ' active' : '');
+    allBtn.textContent = 'Όλες οι μέρες';
+    allBtn.addEventListener('click', () => { filters.day = 'all'; render(); });
+    wrap.appendChild(allBtn);
+
+    state.days.forEach(d => {
+      const b = document.createElement('button');
+      b.className = 'day-tab' + (filters.day === d.id ? ' active' : '');
+      b.textContent = d.badge;
+      b.addEventListener('click', () => { filters.day = d.id; render(); });
+      wrap.appendChild(b);
+    });
+  }
+
+  function updateStats() {
+    const mainStops = state.stops.filter(s => s.day !== 'ideas');
+    const doneCount = mainStops.filter(s => s.done).length;
+    const total = mainStops.length;
+    const pct = total ? Math.round((doneCount / total) * 100) : 0;
+
+    document.getElementById('progressMain').textContent = `${doneCount} / ${total} στάσεις ολοκληρώθηκαν (${pct}%)`;
+    document.getElementById('progressFill').style.width = `${pct}%`;
+
+    const needBook = mainStops.filter(s => s.booking === 'need').length;
+    const booked = mainStops.filter(s => s.booking === 'booked').length;
+    const fromMaps = state.stops.filter(s => s.fromMaps).length;
+
+    document.getElementById('statBooked').textContent = `Κρατήσεις έτοιμες: ${booked}`;
+    document.getElementById('statNeedBook').textContent = `Θέλουν κράτηση: ${needBook}`;
+    document.getElementById('statMaps').textContent = `Από λίστα Maps: ${fromMaps}`;
+  }
+
+  function matchesFilters(s) {
+    if (filters.day !== 'all' && s.day !== filters.day) return false;
+    if (filters.cat !== 'all' && s.cat !== filters.cat) return false;
+    if (filters.onlyMaps && !s.fromMaps) return false;
+    if (filters.onlyNeedBook && s.booking !== 'need') return false;
+    if (filters.onlyRemaining && s.done) return false;
+    if (filters.search) {
+      const q = filters.search.toLowerCase();
+      const hay = (s.title + ' ' + (s.desc || '') + ' ' + (s.info || '')).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+
+  function cycleBooking(stop) {
+    const order = ['walkin', 'need', 'booked'];
+    const idx = order.indexOf(stop.booking || 'walkin');
+    stop.booking = order[(idx + 1) % order.length];
+    saveState();
+    render();
+    showToast(`Κατάσταση: ${BOOK_LABELS[stop.booking]}`);
+  }
+
+  function moveStop(id, dir) {
+    const target = state.stops.find(s => s.id === id);
+    if (!target) return;
+    const sameDay = state.stops.filter(s => s.day === target.day);
+    const pos = sameDay.findIndex(s => s.id === id);
+    const swapPos = pos + dir;
+    if (swapPos < 0 || swapPos >= sameDay.length) return;
+    const other = sameDay[swapPos];
+    const i1 = state.stops.indexOf(target);
+    const i2 = state.stops.indexOf(other);
+    state.stops[i1] = other;
+    state.stops[i2] = target;
+    saveState();
+    render();
+  }
+
+  function render() {
+    populateDaySelects();
+    renderDayTabs();
+    updateStats();
+
+    // Briefing collapse state
+    const bCard = document.getElementById('briefingCard');
+    bCard.classList.toggle('collapsed', !!state.briefingCollapsed);
+    document.getElementById('briefingToggleLabel').textContent = state.briefingCollapsed ? 'Εμφάνιση' : 'Απόκρυψη';
+
+    const container = document.getElementById('daysContainer');
+    container.innerHTML = '';
+
+    const activeFilter = filters.cat !== 'all' || filters.search || filters.onlyMaps || filters.onlyNeedBook || filters.onlyRemaining;
+    let totalShown = 0;
+
+    state.days.forEach(day => {
+      if (filters.day !== 'all' && filters.day !== day.id) return;
+      const dayAll = state.stops.filter(s => s.day === day.id);
+      const dayVis = dayAll.filter(matchesFilters);
+      if (activeFilter && dayVis.length === 0) return;
+
+      totalShown += dayVis.length;
+      const doneCount = dayAll.filter(s => s.done).length;
+
+      const card = document.createElement('section');
+      card.className = 'day-card' + (day.collapsed && !activeFilter && filters.day === 'all' ? ' collapsed' : '');
+
+      const head = document.createElement('div');
+      head.className = 'day-head';
+      head.innerHTML = `
+        <div class="day-head-left">
+          <span class="day-badge ${day.id === 'ideas' ? 'ideas' : ''}">${escHtml(day.badge)}</span>
+          <div class="day-title-wrap">
+            <h2 class="day-title">${escHtml(day.title)}</h2>
+            <p class="day-sub">${escHtml(day.sub)}</p>
+          </div>
+        </div>
+        <div class="day-meta">
+          <span class="day-count ${dayAll.length > 0 && doneCount === dayAll.length ? 'done' : ''}">${doneCount}/${dayAll.length}</span>
+        </div>
+      `;
+      head.addEventListener('click', () => {
+        day.collapsed = !day.collapsed;
+        saveState();
+        card.classList.toggle('collapsed', day.collapsed);
+      });
+
+      const body = document.createElement('div');
+      body.className = 'day-body';
+
+      const ul = document.createElement('ul');
+      ul.className = 'stop-list';
+
+      dayVis.forEach(stop => {
+        const li = document.createElement('li');
+        li.className = 'stop' + (stop.done ? ' done' : '');
+        const bStatus = stop.booking || 'walkin';
+        const showDir = stop.mapQuery && stop.mapQuery !== HOME_ADDR;
+
+        li.innerHTML = `
+          <input type="checkbox" class="stop-check" ${stop.done ? 'checked' : ''} aria-label="Ολοκληρώθηκε">
+          <span class="stop-time ${stop.time ? '' : 'flex'}">${stop.time ? escHtml(stop.time) : 'Ελεύθ.'}</span>
+          <div class="stop-main">
+            <div class="stop-header-line">
+              <span class="stop-title">${escHtml(stop.title)}</span>
+              ${stop.fromMaps ? '<span class="tag tag-maps">★ Λίστα Maps</span>' : ''}
+            </div>
+            ${stop.desc ? `<p class="stop-desc">${escHtml(stop.desc).replace(/\n/g, '<br>')}</p>` : ''}
+            ${stop.info ? `<p class="stop-info">${escHtml(stop.info)}</p>` : ''}
+            <div class="tags">
+              <span class="tag tag-${stop.cat || 'sight'}">${escHtml(CAT_LABELS[stop.cat] || 'Στάση')}</span>
+              <button class="booking-pill ${bStatus}" data-act="book" title="Πάτα για αλλαγή κατάστασης κράτησης">${escHtml(BOOK_LABELS[bStatus])}</button>
+              <a class="map-link" href="${escHtml(getMapUrl(stop))}" target="_blank" rel="noopener">Χάρτης ↗</a>
+              ${showDir ? `<a class="map-link" href="${escHtml(getDirUrl(stop))}" target="_blank" rel="noopener">Οδηγίες από σπίτι ↗</a>` : ''}
+            </div>
+          </div>
+          <div class="stop-btns">
+            <button class="icon-btn" data-act="up" title="Μετακίνηση επάνω">↑</button>
+            <button class="icon-btn" data-act="down" title="Μετακίνηση κάτω">↓</button>
+            <button class="icon-btn" data-act="edit" title="Επεξεργασία / Αλλαγή ημέρας">✎</button>
+            <button class="icon-btn del" data-act="del" title="Διαγραφή">✕</button>
+          </div>
+        `;
+
+        li.querySelector('.stop-check').addEventListener('change', () => {
+          stop.done = !stop.done;
+          saveState();
+          render();
+        });
+        li.querySelector('[data-act="book"]').addEventListener('click', (e) => {
+          e.stopPropagation();
+          cycleBooking(stop);
+        });
+        li.querySelector('[data-act="up"]').addEventListener('click', () => moveStop(stop.id, -1));
+        li.querySelector('[data-act="down"]').addEventListener('click', () => moveStop(stop.id, 1));
+        li.querySelector('[data-act="edit"]').addEventListener('click', () => openEditModal(stop.id));
+        li.querySelector('[data-act="del"]').addEventListener('click', () => {
+          state.stops = state.stops.filter(x => x.id !== stop.id);
+          saveState();
+          render();
+          showToast('Διαγράφηκε η στάση');
+        });
+
+        ul.appendChild(li);
+      });
+
+      body.appendChild(ul);
+
+      // Inline quick add inside each day
+      const addRow = document.createElement('div');
+      addRow.className = 'day-add';
+      const tInp = document.createElement('input');
+      tInp.type = 'text';
+      tInp.className = 'time-inp';
+      tInp.maxLength = 5;
+      tInp.placeholder = '14:00';
+      tInp.value = day.id === 'ideas' ? '' : '14:00';
+      const txtInp = document.createElement('input');
+      txtInp.type = 'text';
+      txtInp.className = 'txt-inp';
+      txtInp.placeholder = `Προσθήκη στάσης σε «${day.badge}»...`;
+      const btn = document.createElement('button');
+      btn.className = 'btn btn-sm';
+      btn.textContent = '+ Προσθήκη';
+
+      const doInline = () => {
+        const title = txtInp.value.trim();
+        if (!title) return;
+        state.stops.push({
+          id: uid(),
+          day: day.id,
+          time: tInp.value,
+          title,
+          desc: '',
+          info: '',
+          cat: day.id === 'ideas' ? 'trip' : 'sight',
+          booking: 'walkin',
+          fromMaps: false,
+          done: false,
+          mapQuery: title
+        });
+        saveState();
+        render();
+        showToast(`Προστέθηκε σε ${day.badge}`);
+      };
+      btn.addEventListener('click', doInline);
+      txtInp.addEventListener('keydown', e => { if (e.key === 'Enter') doInline(); });
+
+      addRow.appendChild(tInp);
+      addRow.appendChild(txtInp);
+      addRow.appendChild(btn);
+      body.appendChild(addRow);
+
+      card.appendChild(head);
+      card.appendChild(body);
+      container.appendChild(card);
+    });
+
+    if (totalShown === 0 && activeFilter) {
+      const empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = 'Δεν βρέθηκαν στάσεις που να ταιριάζουν με τα τρέχοντα φίλτρα.';
+      container.appendChild(empty);
+    }
+  }
+
+  // Briefing accordion toggle
+  document.getElementById('briefingToggle').addEventListener('click', () => {
+    state.briefingCollapsed = !state.briefingCollapsed;
+    saveState();
+    render();
+  });
+
+  // Top Quick Add
+  function addFromTop() {
+    const titleInp = document.getElementById('newTitle');
+    const title = titleInp.value.trim();
+    if (!title) { titleInp.focus(); return; }
+    const day = document.getElementById('newDay').value;
+    const mapInput = document.getElementById('newMapUrl').value.trim();
+    state.stops.push({
+      id: uid(),
+      day,
+      time: document.getElementById('newTime').value,
+      title,
+      desc: document.getElementById('newDesc').value.trim(),
+      info: '',
+      cat: document.getElementById('newCat').value,
+      booking: document.getElementById('newBooking').value,
+      fromMaps: document.getElementById('newFromMaps').checked,
+      done: false,
+      mapQuery: mapInput || title
+    });
+    titleInp.value = '';
+    document.getElementById('newDesc').value = '';
+    document.getElementById('newMapUrl').value = '';
+    document.getElementById('newFromMaps').checked = false;
+    saveState();
+    render();
+    showToast('Προστέθηκε στο πρόγραμμα');
+    titleInp.focus();
+  }
+
+  document.getElementById('btnAdd').addEventListener('click', addFromTop);
+  document.getElementById('newTitle').addEventListener('keydown', e => { if (e.key === 'Enter') addFromTop(); });
+  document.getElementById('newDesc').addEventListener('keydown', e => { if (e.key === 'Enter') addFromTop(); });
+
+  // Category filter chips
+  document.getElementById('catFilters').addEventListener('click', (e) => {
+    const btn = e.target.closest('.chip');
+    if (!btn) return;
+    document.querySelectorAll('#catFilters .chip').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+    filters.cat = btn.getAttribute('data-cat');
+    render();
+  });
+
+  document.getElementById('searchInput').addEventListener('input', e => {
+    filters.search = e.target.value.trim();
+    render();
+  });
+  document.getElementById('onlyMaps').addEventListener('change', e => {
+    filters.onlyMaps = e.target.checked;
+    render();
+  });
+  document.getElementById('onlyNeedBook').addEventListener('change', e => {
+    filters.onlyNeedBook = e.target.checked;
+    render();
+  });
+  document.getElementById('onlyRemaining').addEventListener('change', e => {
+    filters.onlyRemaining = e.target.checked;
+    render();
+  });
+
+  // Edit Modal
+  const modal = document.getElementById('editModal');
+  function openEditModal(id) {
+    const stop = state.stops.find(s => s.id === id);
+    if (!stop) return;
+    editingId = id;
+    document.getElementById('editDay').value = stop.day;
+    document.getElementById('editTime').value = stop.time || '';
+    document.getElementById('editTitle').value = stop.title || '';
+    document.getElementById('editDesc').value = stop.desc || '';
+    document.getElementById('editInfo').value = stop.info || '';
+    document.getElementById('editCat').value = stop.cat || 'sight';
+    document.getElementById('editBooking').value = stop.booking || 'walkin';
+    document.getElementById('editMapUrl').value = stop.mapQuery || '';
+    document.getElementById('editFromMaps').checked = !!stop.fromMaps;
+    modal.classList.add('open');
+    document.getElementById('editTitle').focus();
+  }
+  function closeEditModal() {
+    modal.classList.remove('open');
+    editingId = null;
+  }
+  function saveEditModal() {
+    const stop = state.stops.find(s => s.id === editingId);
+    const title = document.getElementById('editTitle').value.trim();
+    if (!stop || !title) return;
+    stop.day = document.getElementById('editDay').value;
+    stop.time = document.getElementById('editTime').value;
+    stop.title = title;
+    stop.desc = document.getElementById('editDesc').value.trim();
+    stop.info = document.getElementById('editInfo').value.trim();
+    stop.cat = document.getElementById('editCat').value;
+    stop.booking = document.getElementById('editBooking').value;
+    stop.mapQuery = document.getElementById('editMapUrl').value.trim() || title;
+    stop.fromMaps = document.getElementById('editFromMaps').checked;
+    saveState();
+    closeEditModal();
+    render();
+    showToast('Αποθηκεύτηκαν οι αλλαγές');
+  }
+  document.getElementById('btnCancelEdit').addEventListener('click', closeEditModal);
+  document.getElementById('btnSaveEdit').addEventListener('click', saveEditModal);
+  document.getElementById('editTitle').addEventListener('keydown', e => { if (e.key === 'Enter') saveEditModal(); });
+  modal.addEventListener('click', e => { if (e.target === modal) closeEditModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeEditModal(); });
+
+  // Notes
+  const notesEl = document.getElementById('freeNotes');
+  notesEl.value = state.notes || '';
+  notesEl.addEventListener('input', () => {
+    state.notes = notesEl.value;
+    saveState();
+  });
+
+  // Copy Itinerary for WhatsApp
+  document.getElementById('btnCopyPlan').addEventListener('click', async () => {
+    const lines = [
+      'ΠΡΟΓΡΑΜΜΑ ΜΠΟΛΟΝΙΑ (27–31 ΔΕΚΕΜΒΡΙΟΥ 2026)',
+      'Διαμέρισμα: San Martino Luxury Apartments (1 Piazza San Martino)',
+      'Πτήσεις: Aegean A3682 (27/12 08:25→09:40) & A3683 (31/12 09:45→12:50)'
+    ];
+    state.days.forEach(d => {
+      if (filters.day !== 'all' && filters.day !== d.id) return;
+      const items = state.stops.filter(s => s.day === d.id && matchesFilters(s));
+      if (!items.length) return;
+      lines.push(`\n${d.badge} — ${d.title}`);
+      items.forEach(s => {
+        const tm = s.time ? `${s.time} ` : '';
+        const bk = s.booking === 'need' ? ' [Θέλει κράτηση]' : (s.booking === 'booked' ? ' [Κλεισμένο]' : '');
+        const mk = s.done ? '[OK] ' : '';
+        lines.push(`- ${mk}${tm}${s.title}${bk}`);
+      });
+    });
+    const txt = lines.join('\n');
+    try {
+      await navigator.clipboard.writeText(txt);
+      showToast('Αντιγράφηκε το πρόγραμμα στο clipboard');
+    } catch (_) {
+      prompt('Αντίγραψε το πρόγραμμα:', txt);
+    }
+  });
+
+  // Save Updated Self-Contained HTML
+  document.getElementById('btnSaveHtml').addEventListener('click', () => {
+    state.updatedAt = Date.now();
+    saveState();
+    const clone = document.documentElement.cloneNode(true);
+    const emb = clone.querySelector('#embedded-state');
+    if (emb) emb.textContent = JSON.stringify(state).replace(/<\//g, '<\\/');
+    const c = clone.querySelector('#daysContainer');
+    if (c) c.innerHTML = '';
+    const fn = clone.querySelector('#freeNotes');
+    if (fn) fn.textContent = '';
+    const m = clone.querySelector('#editModal');
+    if (m) m.classList.remove('open');
+    const t = clone.querySelector('#toast');
+    if (t) t.classList.remove('show');
+    const html = '<!DOCTYPE html>\n' + clone.outerHTML;
+    const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'Bologna_Itinerary_2026_updated.html';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    showToast('Κατέβηκε ενημερωμένο HTML με όλες τις αλλαγές σου');
+  });
+
+  // JSON Export / Import
+  document.getElementById('btnExportJson').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'bologna_itinerary_2026.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    showToast('Έγινε εξαγωγή JSON');
+  });
+
+  document.getElementById('btnImportJson').addEventListener('click', () => document.getElementById('importFile').click());
+  document.getElementById('importFile').addEventListener('change', (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = JSON.parse(reader.result);
+        if (!Array.isArray(parsed.days) || !Array.isArray(parsed.stops)) throw new Error('invalid');
+        state = parsed;
+        notesEl.value = state.notes || '';
+        saveState();
+        render();
+        showToast('Εισήχθη επιτυχώς το αρχείο JSON');
+      } catch (_) {
+        showToast('Μη έγκυρο αρχείο JSON');
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  });
+
+  document.getElementById('btnPrint').addEventListener('click', () => window.print());
+
+  document.getElementById('btnUncheckAll').addEventListener('click', () => {
+    if (!confirm('Να αποεπιλεγούν όλες οι ολοκληρωμένες στάσεις;')) return;
+    state.stops.forEach(s => { s.done = false; });
+    saveState();
+    render();
+    showToast('Αποεπιλέχθηκαν όλες');
+  });
+
+  document.getElementById('btnReset').addEventListener('click', () => {
+    if (!confirm('Επαναφορά στο αρχικό πρόγραμμα; Θα χαθούν όσες αλλαγές έκανες.')) return;
+    state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+    notesEl.value = state.notes || '';
+    saveState();
+    render();
+    showToast('Έγινε επαναφορά στο αρχικό πρόγραμμα');
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
