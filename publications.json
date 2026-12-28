@@ -1,11 +1,11 @@
 {
   "_readme": "Single source of truth for the Publications section AND the hero article counter. Edit THIS file, never the generated HTML. Rebuild: python3 scripts/build_publications.py (also runs in CI on push). status: published | in_press (requires accepted_date) | under_review (requires since = submission date; journal NOT listed publicly) | revise_resubmit (requires journal + since = decision date). Working papers are auto-ordered R&R -> under review -> other, newest first. The build lints stale statuses. Research themes: `themes` (id/title/blurb) drives the Research section cards; every entry carries `themes: [ids]` (lint: non-empty, known ids), the build counts articles and working papers per theme and tags each pub-item with data-themes for the on-page filter. Quality panel: `journal_ranks` maps every article venue and every R&R journal to {ajg, sjr} (AJG 2024 rating, SCImago best quartile; null = not listed / not indexed) and drives the KPI tiles, the two segmented bars and the data-q / data-ajg filter tags (lint: missing venue, bad value, or ranks unchecked for >18 months).",
   "metrics": {
-    "citations": 133,
+    "citations": 134,
     "h_index": 7,
     "i10_index": 6,
     "source": "Google Scholar",
-    "checked": "2026-12-25"
+    "checked": "2026-12-28"
   },
   "themes": [
     {
@@ -214,21 +214,14 @@
   },
   "articles": [
     {
-      "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
-      "year": 2026,
-      "title": "Geopolitical risk and defence equity: Evidence from conflict escalation and resolution",
-      "venue": "International Review of Economics and Finance",
-      "detail": "106304",
+      "authors": "Gkouskos, G. & Agiropoulos, C.",
+      "year": 2027,
+      "title": "Regulatory Clarification Demand in the EU Single Rulebook: Evidence from the EBA Q&A Process",
+      "venue": "Journal of Banking Regulation",
       "status": "in_press",
-      "accepted_date": "2026-12-23",
-      "links": [
-        {
-          "label": "DOI",
-          "url": "https://doi.org/10.1016/j.iref.2026.106304"
-        }
-      ],
+      "accepted_date": "2026-12-28",
       "themes": [
-        "markets"
+        "regulation"
       ]
     },
     {
@@ -262,6 +255,23 @@
       "accepted_date": "2026-11-15",
       "themes": [
         "structural"
+      ]
+    },
+    {
+      "authors": "Gkouskos, G., Galanos, G. & Agiropoulos, C.",
+      "year": 2027,
+      "title": "Geopolitical risk and defence equity: Evidence from conflict escalation and resolution",
+      "venue": "International Review of Economics and Finance",
+      "detail": "113, 106304",
+      "status": "published",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.iref.2026.106304"
+        }
+      ],
+      "themes": [
+        "markets"
       ]
     },
     {
@@ -1116,18 +1126,6 @@
       "themes": [
         "markets",
         "fiscal"
-      ]
-    },
-    {
-      "authors": "Gkouskos, G. & Agiropoulos, C.",
-      "year": 2026,
-      "title": "Regulatory Clarification Demand and Supervisory Convergence in the EU Single Rulebook",
-      "venue": "Working paper",
-      "status": "revise_resubmit",
-      "since": "2026-11-15",
-      "journal": "Journal of Banking Regulation",
-      "themes": [
-        "regulation"
       ]
     },
     {
